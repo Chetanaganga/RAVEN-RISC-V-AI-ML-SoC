@@ -15,6 +15,8 @@ jobs:
 
       - name: Install OSS CAD Suite (Icarus Verilog, Verilator, Yosys)
         uses: YosysHQ/setup-oss-cad-suite@v3
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}   # avoids API rate limits
 
       - name: Install xPack RISC-V GCC
         run: |
