@@ -584,9 +584,27 @@ def cmd_reports(_args) -> int:
                      or "End-point" in l or re.match(r"ABC: Path\s+\d+", l)]
             (res / "timing" / f"abc_critical_path_{v}.txt").write_text("\n".join(lines) + "\n")
     orfs = ROOT / "physical_design" / "reports" / "orfs_reports"
-    for pat, sub in (("*power*", "power"), ("6_finish.rpt", "timing"), ("*timing*", "timing")):
+    for pat, sub in (("6_finish.rpt", "timing"), ("6_report.json", "timing")):
         for f in orfs.glob(pat):
             shutil.copy(f, res / sub / f.name)
+    fin = orfs / "6_finish.rpt"
+    if fin.exists():                       # power table as reported by OpenROAD
+        lines = fin.read_text().splitlines()
+        idx = [i for i, l in enumerate(lines) if l.startswith("Group") and "Internal" in l]
+        if idx:
+            i = idx[0]
+            (res / "power" / "openroad_power.txt").write_text(
+                "OpenROAD report_power (post-route, vectorless default activity), from "
+                "physical_design/reports/orfs_reports/6_finish.rpt\n\n" + "\n".join(lines[i - 1:i + 10]) + "\n")
+    pdj = ROOT / "physical_design" / "reports" / "pd_summary.json"
+    if pdj.exists():
+        import json
+        m = json.loads(pdj.read_text())
+        keys = ["finish__design__instance__area__stdcell", "finish__design__instance__utilization",
+                "finish__design__instance__count__stdcell"]
+        (res / "area" / "pd_area.md").write_text(
+            "# Post-route area (ORFS metrics)\n\n| Metric | Value |\n|---|---|\n" +
+            "".join(f"| `{k}` | {m.get(k)} |\n" for k in keys))
     return 0
 
 
