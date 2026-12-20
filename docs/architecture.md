@@ -110,5 +110,5 @@ sequenceDiagram
 | M4 Processor/accelerator integration | Complete | `rtl/soc/raven_soc_top.sv` |
 | M5 SoC verification, NN demo | Complete | SoC firmware tests, 2-layer MLP demo bit-exact vs NumPy |
 | M6 Synthesis + baseline PPA | Complete | [synthesis_report.md](synthesis_report.md) |
-| M7 Physical design / GDSII | See [physical_design_report.md](physical_design_report.md) for the current, evidence-backed status |
+| M7 Physical design / GDSII | Complete (GDSII, timing met at 40 MHz, f_max 60 MHz); KLayout DRC not completed (runner memory) | [physical_design_report.md](physical_design_report.md) |
 | M8 Optimisation + final documentation | Complete (ACC_W 32 → 20) | [ppa_analysis.md](ppa_analysis.md) |

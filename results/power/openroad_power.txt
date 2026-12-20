@@ -1,0 +1,13 @@
+OpenROAD report_power (post-route, vectorless default activity), from physical_design/reports/orfs_reports/6_finish.rpt
+
+--------------------------------------------------------------------------
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             5.52e-02   3.65e-05   2.96e-07   5.52e-02  51.7%
+Combinational          6.12e-04   2.71e-03   2.73e-07   3.32e-03   3.1%
+Clock                  2.72e-02   2.11e-02   5.14e-08   4.83e-02  45.2%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  8.31e-02   2.38e-02   6.20e-07   1.07e-01 100.0%

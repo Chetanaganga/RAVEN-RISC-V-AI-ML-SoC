@@ -51,7 +51,7 @@ verification, synthesis, PPA trade-offs and physical design – with every claim
 | **SoC** | 2 KiB IMEM, 1 KiB DMEM, custom single-cycle bus with DMA > CPU arbitration, 3-source interrupt controller, timer, GPIO, test-status pins, program-load (boot) port, reset synchronisers |
 | **Software** | bare-metal crt0 + trap handler, accelerator driver, bit-exact CPU reference, 2-layer MLP demo, 7 assembly test programs |
 | **Verification** | Python RV32I ISS + NumPy golden models, 50 constrained-random CPU programs with bus-stall injection, 836 accelerator vectors (all 512 shapes), exhaustive MAC test, assertions, functional coverage, stack-overflow monitor, gate-level simulation |
-| **Implementation** | Yosys → SKY130 HD (123 k cells, 1.46 mm²), measured PPA optimisation (−9.5 % area, −7.9 % delay), OpenROAD-flow-scripts RTL-to-GDSII in CI |
+| **Implementation** | Yosys → SKY130 HD (123 k cells, 1.46 mm²), measured PPA optimisation (−9.5 % area, −7.9 % delay), OpenROAD RTL-to-GDSII: 3.70 mm² die, timing met with f_max 60 MHz, 106.9 mW |
 
 ## Project status
 
@@ -63,7 +63,7 @@ verification, synthesis, PPA trade-offs and physical design – with every claim
 | 4. Processor ↔ accelerator integration | ✅ Complete | [rtl/soc/raven_soc_top.sv](rtl/soc/raven_soc_top.sv) |
 | 5. SoC verification + NN inference demo | ✅ Complete | [MLP demo report](verification/results/mlp_demo_report.md) |
 | 6. Synthesis + baseline PPA | ✅ Complete | [docs/synthesis_report.md](docs/synthesis_report.md) |
-| 7. Physical design → GDSII | 🔄 Runs in CI (results committed by the workflow) | [docs/physical_design_report.md](docs/physical_design_report.md) |
+| 7. Physical design → GDSII | ✅ GDSII produced, timing met (f_max 60 MHz), router DRC 0, LEC identical · ⚠️ KLayout DRC not completed (CI memory) | [docs/physical_design_report.md](docs/physical_design_report.md) |
 | 8. Optimisation + documentation | ✅ Complete (ACC_W 32 → 20) | [docs/ppa_analysis.md](docs/ppa_analysis.md) |
 | Gate-level simulation of the synthesised netlist | ✅ 4/4 programs pass (incl. accelerator) | [gls_report.md](verification/results/gls_report.md) |
 
@@ -257,22 +257,44 @@ Outputs: `physical_design/reports/` (ORFS reports, logs, metrics, `pd_summary.md
 | Memories (flip-flop) share of area | 63 % | [ppa_analysis.md](docs/ppa_analysis.md) |
 | Clock target | 25 ns (40 MHz) | [raven.sdc](physical_design/constraints/raven.sdc) |
 | Pre-placement critical path (ABC) | 22.89 ns | [abc_timing.txt](synthesis/reports/final/abc_timing.txt) |
-| Post-route timing, power | from the OpenROAD run | [physical_design_report.md](docs/physical_design_report.md) |
+| **Post-route setup / hold WNS** | **+8.33 ns / +0.28 ns** (TNS 0 / 0) | [6_finish.rpt](physical_design/reports/orfs_reports/6_finish.rpt) |
+| **Post-route f_max** | **59.97 MHz** | [pd_summary.md](physical_design/reports/pd_summary.md) |
+| Die / utilisation | 1.925 × 1.925 mm (3.70 mm²) / 45.2 % | [physical_design_report.md](docs/physical_design_report.md) |
+| **Total power** (OpenROAD, vectorless, 40 MHz) | **106.9 mW** – 97 % sequential + clock tree | [physical_design_report.md](docs/physical_design_report.md) |
 | Optimisation ACC_W 32 → 20 | −9.5 % area, −14.2 % cells, −7.9 % delay | [ppa_comparison.md](results/area/ppa_comparison.md) |
 
 <img src="images/synthesis_visualization.png" width="950" alt="Synthesis results"/>
 
 ## GDSII layout
 
-The layout image is produced by KLayout from the final GDSII of the OpenROAD run and committed by the
-[physical-design workflow](.github/workflows/physical_design.yml); see [docs/physical_design_report.md](docs/physical_design_report.md)
-for the current status and numbers. No layout image is shown until a real GDSII exists.
+<div align="center">
+<img src="images/gdsii_layout.png" width="600" alt="RAVEN GDSII layout (KLayout)"/>
+<img src="physical_design/reports/orfs_reports/final_worst_path.webp" width="330" alt="OpenROAD worst path"/>
+</div>
+
+*Left: full-chip rendering of the final SKY130 GDSII (KLayout, 1.925 × 1.925 mm). Right: OpenROAD rendering of the
+post-route critical path (accelerator post-processing lane). Both from CI run
+[50675760149](https://github.com/Chetanaganga/RAVEN-RISC-V-AI-ML-SoC/actions/runs/50675760149).*
+
+| Implementation check | Result |
+|---|---|
+| Detailed-route DRC (TritonRoute) | 0 violations |
+| Antenna | 0 violating nets |
+| Logical equivalence (post-resize, final) | identical |
+| Setup / hold | met (+8.33 ns / +0.28 ns) |
+| KLayout full-chip DRC | not completed – out of memory on the 16 GB CI runner |
+| Max-slew / max-cap DRVs | 26 / 8 remaining |
+
+GDSII: [raven_soc_top.gds.gz](physical_design/results/raven_soc_top.gds.gz) · close-up: [gdsii_layout_zoom.png](images/gdsii_layout_zoom.png) ·
+OpenROAD views: [routing](physical_design/reports/orfs_reports/final_routing.webp), [placement](physical_design/reports/orfs_reports/final_placement.webp),
+[clock tree](physical_design/reports/orfs_reports/final_clocks.webp), [IR drop](physical_design/reports/orfs_reports/final_ir_drop.webp)
 
 ## Known limitations
 
-RV32I + Zicsr only (no M/C extensions), flip-flop memories (63 % of area), 8×8 tile per operation with software tiling,
-DMA-bandwidth-bound accelerator (9 % array utilisation on 8×8×8), synthetic NN weights, event-count (not covergroup)
-coverage, open-source non-sign-off PD flow. Full list: [docs/limitations.md](docs/limitations.md).
+RV32I + Zicsr only (no M/C extensions), flip-flop memories (63 % of area, 97 % of power with the clock tree), 8×8 tile per
+operation with software tiling, DMA-bandwidth-bound accelerator (9 % array utilisation on 8×8×8), synthetic NN weights,
+event-count (not covergroup) coverage, open-source non-sign-off PD flow with an incomplete KLayout DRC (CI memory) and
+26 max-slew / 8 max-cap violations. Full list: [docs/limitations.md](docs/limitations.md).
 
 ## Future improvements
 

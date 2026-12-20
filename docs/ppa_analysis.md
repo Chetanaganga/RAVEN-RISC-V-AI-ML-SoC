@@ -40,7 +40,7 @@ Observations
 |---|---|
 | Target (SDC) | 25 ns / 40 MHz |
 | ABC pre-placement critical path (`synthesis/reports/final/abc_timing.txt`) | **22.89 ns** (no wire, clock-tree or I/O delay) |
-| OpenROAD post-route STA | see [physical_design_report.md](physical_design_report.md) |
+| OpenROAD post-route STA | **setup WNS +8.33 ns, hold WNS +0.28 ns, f_max 59.97 MHz** ([physical_design_report.md](physical_design_report.md)) |
 
 Critical path (ABC `stime -p`, start `u_acc.u_ctrl.row[2]`): accelerator
 output-row select (8:1 mux of 20-bit accumulators) → 33-bit saturating bias
@@ -71,11 +71,21 @@ would raise utilisation far more than a larger array.
 
 ## 3. Power
 
-Yosys does not estimate power. Power figures (internal, switching, leakage,
-default switching-activity assumptions of OpenROAD `report_power`) are taken
-from the physical-design run – see
-[physical_design_report.md](physical_design_report.md). No power numbers are
-claimed from synthesis.
+Yosys does not estimate power; the figures below are OpenROAD `report_power`
+results of the routed design (vectorless default switching activity, typical
+corner, 40 MHz) from [physical_design_report.md](physical_design_report.md):
+
+| Group | Power | Share |
+|---|---|---|
+| Sequential cells | 55.2 mW | 51.7 % |
+| Clock network | 48.3 mW | 45.2 % |
+| Combinational logic | 3.3 mW | 3.1 % |
+| **Total** (internal 83.1, switching 23.8 mW, leakage 0.62 µW) | **106.9 mW** | |
+
+97 % of the estimated power is spent clocking ~31 000 flip-flops (mostly the
+flop-based memories) every cycle. Clock gating (memories, idle accelerator)
+or SRAM macros would cut this substantially. These are tool estimates, not
+measurements.
 
 ## 4. Implemented optimisation: accumulator width 32 → 20 bits
 

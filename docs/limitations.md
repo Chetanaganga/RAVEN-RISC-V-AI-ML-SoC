@@ -39,10 +39,11 @@ boundary of the current implementation, not a hidden defect.
 * Pre-layout timing from ABC has no wire load, clock tree or I/O constraints;
   the authoritative timing/power numbers are those from OpenROAD.
 * The physical-design run uses the open-source OpenROAD flow on SKY130; this is
-  not a sign-off flow (single typical corner, KLayout DRC deck as shipped with
-  ORFS, no antenna/ERC/LVS sign-off guarantee). See
-  [physical_design_report.md](physical_design_report.md) for exactly which
-  checks were executed and their results.
+  not a sign-off flow (single typical corner, vectorless power). Router DRC and
+  antenna checks are clean and logical equivalence passes, but the **KLayout
+  full-chip DRC ran out of memory on the 16 GB CI runner and did not complete**,
+  LVS was not run, and **26 max-slew / 8 max-capacitance violations** remain
+  in the routed design. See [physical_design_report.md](physical_design_report.md).
 * Physical design could not run on the development machine (Windows without
   WSL2 virtualisation or Docker); it is executed in GitHub Actions inside the
   pinned `openroad/orfs` container, and the results are committed back by
