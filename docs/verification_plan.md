@@ -32,10 +32,10 @@ flowchart TB
 | Datapath units | exhaustive / randomised stimulus | SystemVerilog reference arithmetic (64-bit) |
 | Accelerator | 836 vectors: directed corners, all 512 (M,K,N) shapes, 300 random configurations, 6 error cases; run with 0 % and 40 % DMA wait states | NumPy golden model; full 64-word C region (incl. untouched sentinels), STATUS, IRQ |
 | CPU | 50 constrained-random programs (300–1200 instructions, 0–59 % bus stall injection) | Python ISS: retirement trace (pc, instr, rd, value) and store trace (addr, byte-enable, data) must match exactly |
-| CPU directed | 6 self-checking assembly programs | in-program checks → `TEST_STATUS` |
+| CPU / SoC directed | 7 self-checking assembly programs | in-program checks → `TEST_STATUS` |
 | SoC | 2 C firmware tests + MLP demo booted through the program-load pins | in-firmware bit-exact software reference + NumPy comparison of the DMEM dump |
 | Infrastructure | `selftest_must_fail` must be reported as FAIL; mutated vector must be detected | regression script |
-| Netlist | gate-level simulation of the Yosys netlist | pins only (`test_done_o` / `test_pass_o`) |
+| Netlist | gate-level simulation of the Yosys netlist: alu, hazard, irq and accel_quick tests – **4/4 PASS** ([gls_report.md](../verification/results/gls_report.md)) | pins only (`test_done_o` / `test_pass_o`) |
 
 ## 2. Feature checklist
 
@@ -63,6 +63,7 @@ flowchart TB
 | DMA / CPU arbitration on DMEM | accel_sys_test (70 freeze cycles), assertion | PASS |
 | START ignored while busy | accel_sys_test, assertion | PASS |
 | End-to-end NN inference (2-layer INT8 MLP) | mlp_demo vs NumPy | PASS (bit-exact) |
+| Accelerator from assembly: bias/INT32, ReLU/INT8, rounding shift, CYCLES = 136 | accel_quick_test (RTL and gate level) | PASS |
 
 ## 3. Assertions (`verification/assertions/raven_assertions.sv`)
 

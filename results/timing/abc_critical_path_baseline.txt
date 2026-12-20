@@ -1,0 +1,91 @@
+ABC: WireLoad = "none"  Gates = 112095 (  8.1 %)   Cap =  5.2 ff (  4.4 %)   Area =   705749.38 ( 84.7 %)   Delay = 24851.57 ps  (  1.0 %)               
+ABC: Path  0 --    8385 : 0   12 pi                                   A =   0.00  Df =   0.0   -0.0 ps  S =   0.0 ps  Cin =  0.0 ff  Cout =  27.7 ff  Cmax =   0.0 ff  G =    0  
+ABC: Path  1 --   45608 : 2    3 sky130_fd_sc_hd__nand2b_1            A =   6.26  Df = 135.7  -34.9 ps  S =  83.3 ps  Cin =  1.9 ff  Cout =   6.4 ff  Cmax = 150.2 ff  G =  322  
+ABC: Path  2 --   45727 : 2    4 sky130_fd_sc_hd__nor2_1              A =   3.75  Df = 303.1 -134.3 ps  S = 186.9 ps  Cin =  2.4 ff  Cout =   9.2 ff  Cmax =  86.1 ff  G =  374  
+ABC: Path  3 --   45728 : 1   10 sky130_fd_sc_hd__clkbuf_1            A =   3.75  Df = 583.0 -242.2 ps  S = 288.4 ps  Cin =  2.1 ff  Cout =  24.0 ff  Cmax = 130.0 ff  G = 1091  
+ABC: Path  4 --  136436 : 6    1 sky130_fd_sc_hd__a222oi_1            A =  10.01  Df = 739.9  -55.3 ps  S = 249.1 ps  Cin =  2.3 ff  Cout =   2.4 ff  Cmax =  65.9 ff  G =  102  
+ABC: Path  5 --  136437 : 2    2 sky130_fd_sc_hd__nand2_1             A =   3.75  Df = 835.8  -56.5 ps  S =  64.1 ps  Cin =  2.3 ff  Cout =   4.2 ff  Cmax = 166.6 ff  G =  171  
+ABC: Path  6 --  136441 : 3    2 sky130_fd_sc_hd__o21ai_1             A =   5.00  Df = 936.4  -23.5 ps  S = 135.4 ps  Cin =  2.3 ff  Cout =   4.8 ff  Cmax =  80.6 ff  G =  203  
+ABC: Path  7 --  136442 : 1    2 sky130_fd_sc_hd__inv_1               A =   3.75  Df =1010.3  -22.0 ps  S =  66.0 ps  Cin =  2.3 ff  Cout =   6.7 ff  Cmax = 181.3 ff  G =  283  
+ABC: Path  8 --  136443 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =1390.7 -206.5 ps  S =  96.3 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path  9 --  136444 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =1782.6 -391.9 ps  S =  96.3 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 10 --  136445 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =2167.7 -556.2 ps  S =  86.7 ps  Cin =  2.8 ff  Cout =   6.7 ff  Cmax = 155.7 ff  G =  235  
+ABC: Path 11 --  136446 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =2558.1 -743.4 ps  S =  96.3 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 12 --  136447 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =2943.2 -929.9 ps  S =  86.7 ps  Cin =  2.8 ff  Cout =   6.7 ff  Cmax = 155.7 ff  G =  235  
+ABC: Path 13 --  136448 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =3326.7-1061.9 ps  S =  86.8 ps  Cin =  2.8 ff  Cout =   6.7 ff  Cmax = 155.7 ff  G =  235  
+ABC: Path 14 --  136449 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =3710.3-1141.0 ps  S =  86.7 ps  Cin =  2.8 ff  Cout =   6.7 ff  Cmax = 155.7 ff  G =  235  
+ABC: Path 15 --  136450 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =4093.8-1255.0 ps  S =  86.7 ps  Cin =  2.8 ff  Cout =   6.7 ff  Cmax = 155.7 ff  G =  235  
+ABC: Path 16 --  136451 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =4484.2-1341.6 ps  S =  96.3 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 17 --  136452 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =4869.2-1444.9 ps  S =  86.7 ps  Cin =  2.8 ff  Cout =   6.7 ff  Cmax = 155.7 ff  G =  235  
+ABC: Path 18 --  136453 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =5259.6-1510.0 ps  S =  96.3 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 19 --  136454 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =5651.5-1668.8 ps  S =  96.3 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 20 --  136455 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =6036.6-1727.4 ps  S =  86.7 ps  Cin =  2.8 ff  Cout =   6.7 ff  Cmax = 155.7 ff  G =  235  
+ABC: Path 21 --  136456 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =6422.1-1827.4 ps  S =  89.5 ps  Cin =  2.8 ff  Cout =   7.1 ff  Cmax = 155.7 ff  G =  245  
+ABC: Path 22 --  136459 : 2    1 sky130_fd_sc_hd__nand2_1             A =   3.75  Df =6490.4-1844.0 ps  S =  42.9 ps  Cin =  2.3 ff  Cout =   2.4 ff  Cmax = 166.6 ff  G =  100  
+ABC: Path 23 --  136460 : 2    2 sky130_fd_sc_hd__nand2_1             A =   3.75  Df =6556.0-1825.2 ps  S =  78.6 ps  Cin =  2.3 ff  Cout =   6.7 ff  Cmax = 166.6 ff  G =  281  
+ABC: Path 24 --  136461 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =6942.8-2011.8 ps  S =  96.3 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 25 --  136462 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =7327.9-2125.8 ps  S =  86.7 ps  Cin =  2.8 ff  Cout =   6.7 ff  Cmax = 155.7 ff  G =  235  
+ABC: Path 26 --  136463 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =7711.5-2220.5 ps  S =  86.7 ps  Cin =  2.8 ff  Cout =   6.7 ff  Cmax = 155.7 ff  G =  235  
+ABC: Path 27 --  136464 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =8101.8-2360.3 ps  S =  96.3 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 28 --  136465 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =8488.8-2437.5 ps  S =  89.5 ps  Cin =  2.8 ff  Cout =   7.1 ff  Cmax = 155.7 ff  G =  245  
+ABC: Path 29 --  136467 : 2    1 sky130_fd_sc_hd__nand2_1             A =   3.75  Df =8554.1-2390.9 ps  S =  46.3 ps  Cin =  2.3 ff  Cout =   2.0 ff  Cmax = 166.6 ff  G =   86  
+ABC: Path 30 --  136468 : 3    2 sky130_fd_sc_hd__o21ai_1             A =   5.00  Df =8628.8-2360.6 ps  S = 170.5 ps  Cin =  2.3 ff  Cout =   6.7 ff  Cmax =  80.6 ff  G =  288  
+ABC: Path 31 --  136469 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =9007.1-2515.9 ps  S =  86.7 ps  Cin =  2.8 ff  Cout =   6.7 ff  Cmax = 155.7 ff  G =  235  
+ABC: Path 32 --  136470 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =9390.7-2704.1 ps  S =  86.8 ps  Cin =  2.8 ff  Cout =   6.7 ff  Cmax = 155.7 ff  G =  235  
+ABC: Path 33 --  136471 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =9774.2-2794.3 ps  S =  86.7 ps  Cin =  2.8 ff  Cout =   6.7 ff  Cmax = 155.7 ff  G =  235  
+ABC: Path 34 --  136472 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =10159.7-2884.2 ps  S =  89.5 ps  Cin =  2.8 ff  Cout =   7.1 ff  Cmax = 155.7 ff  G =  245  
+ABC: Path 35 --  136475 : 2    1 sky130_fd_sc_hd__nand2_1             A =   3.75  Df =10228.0-2900.8 ps  S =  42.9 ps  Cin =  2.3 ff  Cout =   2.4 ff  Cmax = 166.6 ff  G =  100  
+ABC: Path 36 --  136476 : 2    2 sky130_fd_sc_hd__nand2_1             A =   3.75  Df =10293.6-2882.1 ps  S =  78.6 ps  Cin =  2.3 ff  Cout =   6.7 ff  Cmax = 166.6 ff  G =  281  
+ABC: Path 37 --  136477 : 3    3 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =10685.6-2876.1 ps  S = 102.7 ps  Cin =  2.8 ff  Cout =   8.6 ff  Cmax = 155.7 ff  G =  298  
+ABC: Path 38 --  136493 : 3    2 sky130_fd_sc_hd__and3_1              A =   6.26  Df =10855.2-2778.8 ps  S =  70.8 ps  Cin =  1.5 ff  Cout =   4.9 ff  Cmax = 157.5 ff  G =  308  
+ABC: Path 39 --  136496 : 2    2 sky130_fd_sc_hd__nor2_1              A =   3.75  Df =10997.1-2860.2 ps  S = 139.9 ps  Cin =  2.4 ff  Cout =   6.5 ff  Cmax =  86.1 ff  G =  265  
+ABC: Path 40 --  136497 : 3    2 sky130_fd_sc_hd__o21ai_0             A =   5.00  Df =11105.5-2783.1 ps  S = 194.4 ps  Cin =  1.7 ff  Cout =   4.9 ff  Cmax =  50.4 ff  G =  274  
+ABC: Path 41 --  136505 : 2    1 sky130_fd_sc_hd__nand2_1             A =   3.75  Df =11195.9-2801.2 ps  S =  54.9 ps  Cin =  2.3 ff  Cout =   2.4 ff  Cmax = 166.6 ff  G =  100  
+ABC: Path 42 --  136506 : 3    1 sky130_fd_sc_hd__a21oi_1             A =   5.00  Df =11253.0 -119.6 ps  S = 101.0 ps  Cin =  2.3 ff  Cout =   2.5 ff  Cmax =  74.2 ff  G =  100  
+ABC: Path 43 --  136507 : 2    4 sky130_fd_sc_hd__nor2_1              A =   3.75  Df =11414.5 -208.7 ps  S = 181.4 ps  Cin =  2.4 ff  Cout =   9.0 ff  Cmax =  86.1 ff  G =  359  
+ABC: Path 44 --  136508 : 3    3 sky130_fd_sc_hd__a21oi_1             A =   5.00  Df =11497.3 -124.4 ps  S = 180.5 ps  Cin =  2.3 ff  Cout =   6.6 ff  Cmax =  74.2 ff  G =  272  
+ABC: Path 45 --  136589 : 2    2 sky130_fd_sc_hd__lpflow_inputiso0n_1 A =   6.26  Df =11679.5 -122.5 ps  S =  94.2 ps  Cin =  1.5 ff  Cout =   7.8 ff  Cmax = 158.4 ff  G =  511  
+ABC: Path 46 --  136590 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =12060.8 -298.0 ps  S =  98.6 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 47 --  136591 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =12452.8 -482.7 ps  S =  99.9 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 48 --  136592 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =12844.7 -666.7 ps  S = 100.3 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 49 --  136593 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =13236.6 -850.7 ps  S =  99.9 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 50 --  136594 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =13628.5-1034.8 ps  S =  99.9 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 51 --  136595 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =14020.5-1218.9 ps  S =  99.9 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 52 --  136596 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =14412.4-1403.0 ps  S =  99.9 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 53 --  136597 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =14804.3-1587.1 ps  S = 106.7 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 54 --  136598 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =15197.1-1769.9 ps  S = 103.0 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  274  
+ABC: Path 55 --  136599 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =15589.2-1953.1 ps  S =  99.9 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 56 --  136600 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =15981.1-2137.2 ps  S =  99.9 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 57 --  136601 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =16373.0-2321.3 ps  S = 101.9 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 58 --  136602 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =16765.0-2504.7 ps  S =  99.9 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 59 --  136603 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =17156.9-2688.8 ps  S =  99.9 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 60 --  136604 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =17549.7-2874.0 ps  S =  99.7 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  274  
+ABC: Path 61 --  136605 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =17941.8-3058.3 ps  S =  99.9 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 62 --  136606 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =18333.7-3242.4 ps  S =  99.9 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 63 --  136607 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =18710.6-3427.4 ps  S =  81.1 ps  Cin =  2.8 ff  Cout =   5.6 ff  Cmax = 155.7 ff  G =  194  
+ABC: Path 64 --  136608 : 3    3 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =19110.9-3614.2 ps  S = 114.0 ps  Cin =  2.8 ff  Cout =   9.6 ff  Cmax = 155.7 ff  G =  335  
+ABC: Path 65 --  136609 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =19505.6-3796.1 ps  S = 104.7 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 66 --  136610 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =19897.5-3978.5 ps  S = 104.8 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 67 --  136611 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =20289.4-4160.9 ps  S = 104.7 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 68 --  136612 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =20681.3-4343.2 ps  S = 101.6 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 69 --  136613 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =21073.2-4526.7 ps  S = 102.0 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 70 --  136614 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =21465.1-4710.1 ps  S =  99.9 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 71 --  136615 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =21841.8-4894.9 ps  S =  81.1 ps  Cin =  2.8 ff  Cout =   5.6 ff  Cmax = 155.7 ff  G =  193  
+ABC: Path 72 --  136616 : 3    3 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =22230.4-5082.7 ps  S = 100.0 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  271  
+ABC: Path 73 --  136617 : 2    3 sky130_fd_sc_hd__nor2b_1             A =   6.26  Df =22394.4-5052.6 ps  S = 163.6 ps  Cin =  1.9 ff  Cout =   7.3 ff  Cmax =  82.4 ff  G =  363  
+ABC: Path 74 --  136644 : 3    2 sky130_fd_sc_hd__o21ai_1             A =   5.00  Df =22576.3-5118.6 ps  S = 176.0 ps  Cin =  2.3 ff  Cout =   7.1 ff  Cmax =  80.6 ff  G =  298  
+ABC: Path 75 --  136645 : 2    2 sky130_fd_sc_hd__xor2_1              A =   8.76  Df =22779.3-5165.5 ps  S = 156.1 ps  Cin =  4.4 ff  Cout =   5.1 ff  Cmax =  76.9 ff  G =  109  
+ABC: Path 76 --  136714 : 2    1 sky130_fd_sc_hd__nor2_1              A =   3.75  Df =22831.8-5137.0 ps  S =  80.9 ps  Cin =  2.4 ff  Cout =   2.5 ff  Cmax =  86.1 ff  G =   98  
+ABC: Path 77 --  136715 : 3    2 sky130_fd_sc_hd__a21oi_1             A =   5.00  Df =22970.9 -176.6 ps  S = 134.5 ps  Cin =  2.3 ff  Cout =   4.2 ff  Cmax =  74.2 ff  G =  172  
+ABC: Path 78 --  136716 : 2    1 sky130_fd_sc_hd__nand2_1             A =   3.75  Df =23030.8 -160.1 ps  S =  43.4 ps  Cin =  2.3 ff  Cout =   1.7 ff  Cmax = 166.6 ff  G =   71  
+ABC: Path 79 --  136717 : 3    2 sky130_fd_sc_hd__o21ai_0             A =   5.00  Df =23109.0 -157.8 ps  S = 175.9 ps  Cin =  1.7 ff  Cout =   4.2 ff  Cmax =  50.4 ff  G =  236  
+ABC: Path 80 --  136743 : 3    2 sky130_fd_sc_hd__a21oi_1             A =   5.00  Df =23211.8  -84.6 ps  S = 147.5 ps  Cin =  2.3 ff  Cout =   4.9 ff  Cmax =  74.2 ff  G =  201  
+ABC: Path 81 --  136745 : 3    3 sky130_fd_sc_hd__a21o_1              A =   7.51  Df =23406.7 -123.9 ps  S =  71.6 ps  Cin =  2.4 ff  Cout =   6.6 ff  Cmax = 177.6 ff  G =  266  
+ABC: Path 82 --  136751 : 4    1 sky130_fd_sc_hd__or4_1               A =   7.51  Df =23893.8 -201.1 ps  S =  79.4 ps  Cin =  1.5 ff  Cout =   2.5 ff  Cmax = 167.6 ff  G =  157  
+ABC: Path 83 --  136760 : 3    1 sky130_fd_sc_hd__nor3_1              A =   5.00  Df =24061.4 -329.0 ps  S = 141.5 ps  Cin =  2.4 ff  Cout =   2.5 ff  Cmax =  52.2 ff  G =   99  
+ABC: Path 84 --  136761 : 5    1 sky130_fd_sc_hd__a41oi_1             A =   8.76  Df =24186.7 -250.7 ps  S = 149.4 ps  Cin =  2.3 ff  Cout =   2.6 ff  Cmax =  65.9 ff  G =  105  
+ABC: Path 85 --  136869 : 3    1 sky130_fd_sc_hd__nor3_1              A =   5.00  Df =24357.2 -352.3 ps  S = 122.9 ps  Cin =  2.4 ff  Cout =   1.8 ff  Cmax =  52.2 ff  G =   71  
+ABC: Path 86 --  136870 : 3    7 sky130_fd_sc_hd__o21ai_0             A =   5.00  Df =24535.3 -161.8 ps  S = 447.1 ps  Cin =  1.7 ff  Cout =  13.9 ff  Cmax =  50.4 ff  G =  785  
+ABC: Path 87 --  136938 : 3    1 sky130_fd_sc_hd__o21ai_0             A =   5.00  Df =24737.3  -84.9 ps  S = 132.6 ps  Cin =  1.7 ff  Cout =   2.5 ff  Cmax =  50.4 ff  G =  136  
+ABC: Path 88 --  136939 : 4    1 sky130_fd_sc_hd__a22o_1              A =   8.76  Df =24851.6  -12.6 ps  S =  28.3 ps  Cin =  2.4 ff  Cout =   0.0 ff  Cmax = 159.3 ff  G =    0  
+ABC: Start-point = pi8384 (\u_acc.u_ctrl.row [1]).  End-point = po3809 ($auto$rtlil.cc:3445:MuxGate$343578).

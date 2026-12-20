@@ -31,7 +31,8 @@ RESULTS = ROOT / "verification" / "results"
 PYREF = ROOT / "software" / "python_reference"
 PY = sys.executable
 
-ASM_TESTS = ["alu_test", "branch_test", "loadstore_test", "hazard_test", "csr_trap_test", "irq_test"]
+ASM_TESTS = ["alu_test", "branch_test", "loadstore_test", "hazard_test", "csr_trap_test", "irq_test",
+             "accel_quick_test"]
 C_TESTS = ["accel_soc_test", "accel_sys_test", "mlp_demo"]
 
 
@@ -603,7 +604,7 @@ def main() -> None:
     y.add_argument("--hier", action="store_true", help="hierarchical run for the per-block area breakdown")
     sub.add_parser("ppa")
     g = sub.add_parser("gls")
-    g.add_argument("--tests", nargs="+", default=["alu_test", "hazard_test", "irq_test"])
+    g.add_argument("--tests", nargs="+", default=["alu_test", "hazard_test", "irq_test", "accel_quick_test"])
     sub.add_parser("reports")
     args = ap.parse_args()
     fn = {"lint": cmd_lint, "sim": cmd_sim, "regression": cmd_regression, "synth": cmd_synth,

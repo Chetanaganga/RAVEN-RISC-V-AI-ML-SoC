@@ -49,7 +49,7 @@ verification, synthesis, PPA trade-offs and physical design – with every claim
 | **CPU** | RV32I + Zicsr, M-mode, 5-stage pipeline, full forwarding, 1-cycle load-use interlock, branch resolution in EX, precise traps (9 exception causes), external interrupts, 64-bit cycle/instret counters |
 | **Accelerator** | 8×8 systolic array of signed INT8 MACs with 20-bit accumulators, M/K/N 1–8, saturating INT32 bias, ReLU, round-half-up requantisation to INT8, DMA master, polling or IRQ completion, error detection |
 | **SoC** | 2 KiB IMEM, 1 KiB DMEM, custom single-cycle bus with DMA > CPU arbitration, 3-source interrupt controller, timer, GPIO, test-status pins, program-load (boot) port, reset synchronisers |
-| **Software** | bare-metal crt0 + trap handler, accelerator driver, bit-exact CPU reference, 2-layer MLP demo, 6 assembly test programs |
+| **Software** | bare-metal crt0 + trap handler, accelerator driver, bit-exact CPU reference, 2-layer MLP demo, 7 assembly test programs |
 | **Verification** | Python RV32I ISS + NumPy golden models, 50 constrained-random CPU programs with bus-stall injection, 836 accelerator vectors (all 512 shapes), exhaustive MAC test, assertions, functional coverage, stack-overflow monitor, gate-level simulation |
 | **Implementation** | Yosys → SKY130 HD (123 k cells, 1.46 mm²), measured PPA optimisation (−9.5 % area, −7.9 % delay), OpenROAD-flow-scripts RTL-to-GDSII in CI |
 
@@ -65,7 +65,7 @@ verification, synthesis, PPA trade-offs and physical design – with every claim
 | 6. Synthesis + baseline PPA | ✅ Complete | [docs/synthesis_report.md](docs/synthesis_report.md) |
 | 7. Physical design → GDSII | 🔄 Runs in CI (results committed by the workflow) | [docs/physical_design_report.md](docs/physical_design_report.md) |
 | 8. Optimisation + documentation | ✅ Complete (ACC_W 32 → 20) | [docs/ppa_analysis.md](docs/ppa_analysis.md) |
-| Gate-level simulation of the netlist | 🔄 see [gls_report](verification/results/gls_report.md) | |
+| Gate-level simulation of the synthesised netlist | ✅ 4/4 programs pass (incl. accelerator) | [gls_report.md](verification/results/gls_report.md) |
 
 ## System architecture
 
@@ -227,7 +227,8 @@ Outputs: `physical_design/reports/` (ORFS reports, logs, metrics, `pd_summary.md
 | Datapath unit tests (exhaustive 8×8 MAC, all 32 shifts, bias/ReLU) | 410 144 checks, 0 errors |
 | Accelerator vs NumPy (836 vectors, 0 % / 40 % DMA wait states, baseline config) | all pass, 512/512 shapes |
 | 50 random CPU programs vs Python ISS (trace + stores, bus stalls) | 50/50 pass |
-| 6 directed assembly tests (ALU, branches, loads/stores, hazards, CSR/traps, IRQ) | all pass |
+| 7 directed assembly tests (ALU, branches, loads/stores, hazards, CSR/traps, IRQ, accelerator) | all pass |
+| Gate-level simulation of the Yosys netlist (ALU, hazards, IRQ, accelerator) | 4/4 pass |
 | SoC firmware: accelerator results, errors, IRQ, DMA arbitration | all pass |
 | 2-layer MLP vs NumPy golden | bit-exact, 146.5× speed-up |
 | Assertions / stack monitor | 0 violations |

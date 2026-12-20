@@ -2,4 +2,4 @@ verilator_bin --lint-only -Wall --top-module raven_soc_top C:\Users\Darshan Gowd
 
 - V e r i l a t i o n   R e p o r t: Verilator 5.055 devel rev v5.054-663-g3dd6e3d46 (mod)
 - Verilator: Built from 1.924 MB sources in 33 modules, into 0.834 MB in 3 C++ files needing 0.000 MB
-- Verilator: Walltime 0.667 s (elab=0.087, cvt=0.401, bld=0.000); cpu 0.000 s on 1 threads; allocated 30.316 MB
+- Verilator: Walltime 0.516 s (elab=0.104, cvt=0.266, bld=0.000); cpu 0.000 s on 1 threads; allocated 30.613 MB
