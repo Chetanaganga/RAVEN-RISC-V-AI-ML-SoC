@@ -1,0 +1,16 @@
+`verilator_config
+// -----------------------------------------------------------------------------
+// RAVEN SoC - Verilator lint waivers. Every waiver below is intentional:
+// -----------------------------------------------------------------------------
+// pipeline_registers.sv deliberately groups the four stage-boundary registers
+lint_off -rule DECLFILENAME -file "*pipeline_registers.sv"
+// 2-flop reset synchroniser: async assert / sync de-assert is the intended design
+lint_off -rule SYNCASYNCNET -file "*reset_controller.sv"
+// feeder generate loop: "step >= 0" for lane 0 is trivially true
+lint_off -rule UNSIGNED -file "*accelerator_controller.sv"
+// byte-address LSBs / upper data bits ignored by word-aligned or narrow registers
+lint_off -rule UNUSEDSIGNAL -file "*instruction_memory.sv"
+lint_off -rule UNUSEDSIGNAL -file "*memory_bus.sv"
+lint_off -rule UNUSEDSIGNAL -file "*interrupt_controller.sv"
+lint_off -rule UNUSEDSIGNAL -file "*csr_unit.sv" -match "*mtvec*"
+lint_off -rule UNUSEDSIGNAL -file "*csr_unit.sv" -match "*mepc*"
