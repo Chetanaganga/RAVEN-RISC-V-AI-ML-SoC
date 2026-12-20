@@ -27,6 +27,7 @@ fi
 
 export RAVEN_ROOT
 CONFIG="${RAVEN_ROOT}/physical_design/config/config.mk"
+mkdir -p "${RAVEN_ROOT}/physical_design/reports" "${RAVEN_ROOT}/physical_design/results" "${RAVEN_ROOT}/images"
 START=$(date +%s)
 echo "[pnr] ORFS flow: $(cd "${FLOW_HOME}" && git describe --always 2>/dev/null || echo unknown)"
 echo "[pnr] openroad: $(openroad -version 2>/dev/null || echo unknown)  yosys: $(yosys -V 2>/dev/null || echo unknown)"

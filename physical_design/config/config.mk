@@ -14,6 +14,12 @@ export PLATFORM        = sky130hd
 export VERILOG_FILES = $(foreach f,$(shell cat $(RAVEN_ROOT)/rtl/rtl_files.f),$(RAVEN_ROOT)/$(f))
 export SDC_FILE      = $(RAVEN_ROOT)/physical_design/constraints/raven.sdc
 
+# ---------------------------------------------------------------- synthesis
+# IMEM (512x32 = 16 Kbit) and DMEM (256x32 = 8 Kbit) are intentionally built
+# from flip-flops (no SRAM macros, see docs/architecture.md D2); ORFS refuses
+# memories above 4 Kbit in flops unless the limit is raised explicitly.
+export SYNTH_MEMORY_MAX_BITS = 16384
+
 # ---------------------------------------------------------------- floorplan
 # ~70% of the standard-cell area is flip-flop based memory (IMEM 2 KiB,
 # DMEM 1 KiB) plus 64 INT8 MAC PEs; a moderate utilisation keeps global
