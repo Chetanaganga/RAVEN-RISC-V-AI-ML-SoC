@@ -7,7 +7,7 @@
 37.2. Extracting gate netlist of module `\raven_soc_top' to `<abc-temp-dir>/input.blif'..
 Warning: ABC: merged SCL conversion failed, falling back to liberty format
 ABC: conversion output:
-'C:\Users\DARSHA~1\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
+'<home>\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
 
 operable program or batch file.
 
@@ -19,7 +19,7 @@ Extracted 122638 gates and 153338 wires to a netlist network with 30700 inputs a
 Running ABC script: <abc-temp-dir>/abc.script
 ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
 ABC: + read_blif <abc-temp-dir>/input.blif 
-ABC: + read_lib -w C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: + read_lib -w <repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
 ABC: Parsing finished successfully.  Parsing time =     0.18 sec
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
@@ -115,7 +115,7 @@ ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
-ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.50 sec
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "<repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.50 sec
 ABC: Memory =   16.01 MB. Time =     0.50 sec
 ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
 ABC: + strash 

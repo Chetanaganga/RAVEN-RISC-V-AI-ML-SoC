@@ -1,7 +1,7 @@
-vvp -n C:\Users\Darshan Gowda\Processor_AIML_SoC\build\sim\tb_accel.vvp +vectors=C:\Users\Darshan Gowda\Processor_AIML_SoC\build\accel\accel_vectors.txt +stall_pct=40 +seed=7 +perf=C:\Users\Darshan Gowda\Processor_AIML_SoC\build\accel\perf_stall40.txt
+vvp -n <repo>\build\sim\tb_accel.vvp +vectors=<repo>\build\accel\accel_vectors.txt +stall_pct=40 +seed=7 +perf=<repo>\build\accel\perf_stall40.txt
 
 ==================================================================
 ACCEL RESULT PASS : 836 tests, 0 failures (stall_pct=40, ACC_W=20)
 COVERAGE shapes(MxKxN) 512/512  int8=419 relu=417 bias=399 error_cases=6
 ==================================================================
-C:\Users\Darshan Gowda\Processor_AIML_SoC\verification\testbench\tb_ai_accelerator.sv:120: $finish called at 823640000 (1ps)
+<repo>\verification\testbench\tb_ai_accelerator.sv:120: $finish called at 823640000 (1ps)

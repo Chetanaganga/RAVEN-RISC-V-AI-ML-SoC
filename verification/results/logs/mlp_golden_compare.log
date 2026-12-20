@@ -1,4 +1,4 @@
-C:\Users\Darshan Gowda\AppData\Local\Programs\Python\Python310\python.exe C:\Users\Darshan Gowda\Processor_AIML_SoC\software\python_reference\compare_mlp.py C:\Users\Darshan Gowda\Processor_AIML_SoC\build\sw\mlp_demo\mlp_demo.elf C:\Users\Darshan Gowda\Processor_AIML_SoC\build\sw\mlp_demo\dmem_dump.hex --report C:\Users\Darshan Gowda\Processor_AIML_SoC\verification\results\mlp_demo_report.md
+<home>\AppData\Local\Programs\Python\Python310\python.exe <repo>\software\python_reference\compare_mlp.py <repo>\build\sw\mlp_demo\mlp_demo.elf <repo>\build\sw\mlp_demo\dmem_dump.hex --report <repo>\verification\results\mlp_demo_report.md
 
 [mlp] hidden(INT8)  : MATCH
 [mlp] logits(INT32) : MATCH

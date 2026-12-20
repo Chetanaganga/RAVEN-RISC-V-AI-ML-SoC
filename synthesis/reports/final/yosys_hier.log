@@ -11119,8 +11119,8 @@ Optimizing module alu.
 
 32.20. Executing TECHMAP pass (map to technology primitives).
 
-32.20.1. Executing Verilog-2005 frontend: C:\Users\DARSHA~1\eda\oss-cad-suite\bin\../share/yosys/techmap.v
-Parsing Verilog input from `C:\Users\DARSHA~1\eda\oss-cad-suite\bin\../share/yosys/techmap.v' to AST representation.
+32.20.1. Executing Verilog-2005 frontend: <home>\eda\oss-cad-suite\bin\../share/yosys/techmap.v
+Parsing Verilog input from `<home>\eda\oss-cad-suite\bin\../share/yosys/techmap.v' to AST representation.
 Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
 Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
 Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
@@ -66949,7 +66949,7 @@ Mapping DFF/DLATCH cells in module `\alu':
 34.2. Extracting gate netlist of module `$paramod\instruction_memory\DEPTH=s32'00000000000000000000001000000000' to `<abc-temp-dir>/input.blif'..
 Warning: ABC: merged SCL conversion failed, falling back to liberty format
 ABC: conversion output:
-'C:\Users\DARSHA~1\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
+'<home>\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
 
 operable program or batch file.
 
@@ -66962,7 +66962,7 @@ No matching clock domain found. Not extracting any FF cells.
 34.4. Extracting gate netlist of module `$paramod\data_memory\DEPTH=s32'00000000000000000000000100000000' to `<abc-temp-dir>/input.blif'..
 Warning: ABC: merged SCL conversion failed, falling back to liberty format
 ABC: conversion output:
-'C:\Users\DARSHA~1\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
+'<home>\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
 
 operable program or batch file.
 
@@ -66975,7 +66975,7 @@ No matching clock domain found. Not extracting any FF cells.
 34.6. Extracting gate netlist of module `\register_file' to `<abc-temp-dir>/input.blif'..
 Warning: ABC: merged SCL conversion failed, falling back to liberty format
 ABC: conversion output:
-'C:\Users\DARSHA~1\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
+'<home>\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
 
 operable program or batch file.
 
@@ -66988,7 +66988,7 @@ No matching clock domain found. Not extracting any FF cells.
 34.8. Extracting gate netlist of module `$paramod\weight_buffer\DIM=s32'00000000000000000000000000001000' to `<abc-temp-dir>/input.blif'..
 Warning: ABC: merged SCL conversion failed, falling back to liberty format
 ABC: conversion output:
-'C:\Users\DARSHA~1\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
+'<home>\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
 
 operable program or batch file.
 
@@ -67001,7 +67001,7 @@ No matching clock domain found. Not extracting any FF cells.
 34.10. Extracting gate netlist of module `$paramod\accelerator_controller\DIM=s32'00000000000000000000000000001000' to `<abc-temp-dir>/input.blif'..
 Warning: ABC: merged SCL conversion failed, falling back to liberty format
 ABC: conversion output:
-'C:\Users\DARSHA~1\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
+'<home>\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
 
 operable program or batch file.
 
@@ -67014,7 +67014,7 @@ No matching clock domain found. Not extracting any FF cells.
 34.12. Extracting gate netlist of module `$paramod$167f98690dd5924e516c566efb3d3a4394454985\ai_accelerator' to `<abc-temp-dir>/input.blif'..
 Warning: ABC: merged SCL conversion failed, falling back to liberty format
 ABC: conversion output:
-'C:\Users\DARSHA~1\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
+'<home>\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
 
 operable program or batch file.
 
@@ -67027,7 +67027,7 @@ No matching clock domain found. Not extracting any FF cells.
 34.14. Extracting gate netlist of module `$paramod\activation_buffer\DIM=s32'00000000000000000000000000001000' to `<abc-temp-dir>/input.blif'..
 Warning: ABC: merged SCL conversion failed, falling back to liberty format
 ABC: conversion output:
-'C:\Users\DARSHA~1\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
+'<home>\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
 
 operable program or batch file.
 
@@ -67040,7 +67040,7 @@ No matching clock domain found. Not extracting any FF cells.
 34.16. Extracting gate netlist of module `$paramod\riscv_core\RESET_PC=32'00000000000000000000000000000000' to `<abc-temp-dir>/input.blif'..
 Warning: ABC: merged SCL conversion failed, falling back to liberty format
 ABC: conversion output:
-'C:\Users\DARSHA~1\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
+'<home>\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
 
 operable program or batch file.
 
@@ -67053,7 +67053,7 @@ No matching clock domain found. Not extracting any FF cells.
 34.18. Extracting gate netlist of module `\csr_unit' to `<abc-temp-dir>/input.blif'..
 Warning: ABC: merged SCL conversion failed, falling back to liberty format
 ABC: conversion output:
-'C:\Users\DARSHA~1\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
+'<home>\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
 
 operable program or batch file.
 
@@ -67066,7 +67066,7 @@ No matching clock domain found. Not extracting any FF cells.
 34.20. Extracting gate netlist of module `\alu' to `<abc-temp-dir>/input.blif'..
 Warning: ABC: merged SCL conversion failed, falling back to liberty format
 ABC: conversion output:
-'C:\Users\DARSHA~1\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
+'<home>\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
 
 operable program or batch file.
 
@@ -67079,7 +67079,7 @@ No matching clock domain found. Not extracting any FF cells.
 34.22. Extracting gate netlist of module `\sys_regs' to `<abc-temp-dir>/input.blif'..
 Warning: ABC: merged SCL conversion failed, falling back to liberty format
 ABC: conversion output:
-'C:\Users\DARSHA~1\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
+'<home>\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
 
 operable program or batch file.
 
@@ -67092,7 +67092,7 @@ No matching clock domain found. Not extracting any FF cells.
 34.24. Extracting gate netlist of module `\register_interface' to `<abc-temp-dir>/input.blif'..
 Warning: ABC: merged SCL conversion failed, falling back to liberty format
 ABC: conversion output:
-'C:\Users\DARSHA~1\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
+'<home>\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
 
 operable program or batch file.
 
@@ -67105,7 +67105,7 @@ No matching clock domain found. Not extracting any FF cells.
 34.26. Extracting gate netlist of module `$paramod\result_buffer\DIM=s32'00000000000000000000000000001000' to `<abc-temp-dir>/input.blif'..
 Warning: ABC: merged SCL conversion failed, falling back to liberty format
 ABC: conversion output:
-'C:\Users\DARSHA~1\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
+'<home>\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
 
 operable program or batch file.
 
@@ -67118,7 +67118,7 @@ No matching clock domain found. Not extracting any FF cells.
 34.28. Extracting gate netlist of module `$paramod\mac_unit\ACC_W=s32'00000000000000000000000000010100' to `<abc-temp-dir>/input.blif'..
 Warning: ABC: merged SCL conversion failed, falling back to liberty format
 ABC: conversion output:
-'C:\Users\DARSHA~1\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
+'<home>\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
 
 operable program or batch file.
 
@@ -67131,7 +67131,7 @@ No matching clock domain found. Not extracting any FF cells.
 34.30. Extracting gate netlist of module `\id_ex_reg' to `<abc-temp-dir>/input.blif'..
 Warning: ABC: merged SCL conversion failed, falling back to liberty format
 ABC: conversion output:
-'C:\Users\DARSHA~1\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
+'<home>\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
 
 operable program or batch file.
 
@@ -67144,7 +67144,7 @@ No matching clock domain found. Not extracting any FF cells.
 34.32. Extracting gate netlist of module `\ex_mem_reg' to `<abc-temp-dir>/input.blif'..
 Warning: ABC: merged SCL conversion failed, falling back to liberty format
 ABC: conversion output:
-'C:\Users\DARSHA~1\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
+'<home>\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
 
 operable program or batch file.
 
@@ -67157,7 +67157,7 @@ No matching clock domain found. Not extracting any FF cells.
 34.34. Extracting gate netlist of module `\quantization_unit' to `<abc-temp-dir>/input.blif'..
 Warning: ABC: merged SCL conversion failed, falling back to liberty format
 ABC: conversion output:
-'C:\Users\DARSHA~1\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
+'<home>\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
 
 operable program or batch file.
 
@@ -67170,7 +67170,7 @@ No matching clock domain found. Not extracting any FF cells.
 34.36. Extracting gate netlist of module `$paramod\memory_bus\DMEM_DEPTH=s32'00000000000000000000000100000000' to `<abc-temp-dir>/input.blif'..
 Warning: ABC: merged SCL conversion failed, falling back to liberty format
 ABC: conversion output:
-'C:\Users\DARSHA~1\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
+'<home>\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
 
 operable program or batch file.
 
@@ -67183,7 +67183,7 @@ No matching clock domain found. Not extracting any FF cells.
 34.38. Extracting gate netlist of module `\activation_unit' to `<abc-temp-dir>/input.blif'..
 Warning: ABC: merged SCL conversion failed, falling back to liberty format
 ABC: conversion output:
-'C:\Users\DARSHA~1\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
+'<home>\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
 
 operable program or batch file.
 
@@ -67196,7 +67196,7 @@ No matching clock domain found. Not extracting any FF cells.
 34.40. Extracting gate netlist of module `\mem_wb_reg' to `<abc-temp-dir>/input.blif'..
 Warning: ABC: merged SCL conversion failed, falling back to liberty format
 ABC: conversion output:
-'C:\Users\DARSHA~1\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
+'<home>\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
 
 operable program or batch file.
 
@@ -67209,7 +67209,7 @@ No matching clock domain found. Not extracting any FF cells.
 34.42. Extracting gate netlist of module `\if_id_reg' to `<abc-temp-dir>/input.blif'..
 Warning: ABC: merged SCL conversion failed, falling back to liberty format
 ABC: conversion output:
-'C:\Users\DARSHA~1\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
+'<home>\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
 
 operable program or batch file.
 
@@ -67222,7 +67222,7 @@ No matching clock domain found. Not extracting any FF cells.
 34.44. Extracting gate netlist of module `\control_unit' to `<abc-temp-dir>/input.blif'..
 Warning: ABC: merged SCL conversion failed, falling back to liberty format
 ABC: conversion output:
-'C:\Users\DARSHA~1\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
+'<home>\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
 
 operable program or batch file.
 
@@ -67235,7 +67235,7 @@ No matching clock domain found. Not extracting any FF cells.
 34.46. Extracting gate netlist of module `$paramod\processing_element\ACC_W=s32'00000000000000000000000000010100' to `<abc-temp-dir>/input.blif'..
 Warning: ABC: merged SCL conversion failed, falling back to liberty format
 ABC: conversion output:
-'C:\Users\DARSHA~1\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
+'<home>\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
 
 operable program or batch file.
 
@@ -67248,7 +67248,7 @@ No matching clock domain found. Not extracting any FF cells.
 34.48. Extracting gate netlist of module `\instruction_decoder' to `<abc-temp-dir>/input.blif'..
 Warning: ABC: merged SCL conversion failed, falling back to liberty format
 ABC: conversion output:
-'C:\Users\DARSHA~1\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
+'<home>\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
 
 operable program or batch file.
 
@@ -67261,7 +67261,7 @@ No matching clock domain found. Not extracting any FF cells.
 34.50. Extracting gate netlist of module `$paramod$167f98690dd5924e516c566efb3d3a4394454985\systolic_array' to `<abc-temp-dir>/input.blif'..
 Warning: ABC: merged SCL conversion failed, falling back to liberty format
 ABC: conversion output:
-'C:\Users\DARSHA~1\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
+'<home>\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
 
 operable program or batch file.
 
@@ -67274,7 +67274,7 @@ No matching clock domain found. Not extracting any FF cells.
 34.52. Extracting gate netlist of module `$paramod\interrupt_controller\NSRC=s32'00000000000000000000000000000011' to `<abc-temp-dir>/input.blif'..
 Warning: ABC: merged SCL conversion failed, falling back to liberty format
 ABC: conversion output:
-'C:\Users\DARSHA~1\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
+'<home>\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
 
 operable program or batch file.
 
@@ -67287,7 +67287,7 @@ No matching clock domain found. Not extracting any FF cells.
 34.54. Extracting gate netlist of module `\forwarding_unit' to `<abc-temp-dir>/input.blif'..
 Warning: ABC: merged SCL conversion failed, falling back to liberty format
 ABC: conversion output:
-'C:\Users\DARSHA~1\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
+'<home>\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
 
 operable program or batch file.
 
@@ -67300,7 +67300,7 @@ No matching clock domain found. Not extracting any FF cells.
 34.56. Extracting gate netlist of module `\hazard_unit' to `<abc-temp-dir>/input.blif'..
 Warning: ABC: merged SCL conversion failed, falling back to liberty format
 ABC: conversion output:
-'C:\Users\DARSHA~1\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
+'<home>\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
 
 operable program or batch file.
 
@@ -67313,7 +67313,7 @@ No matching clock domain found. Not extracting any FF cells.
 34.58. Extracting gate netlist of module `\raven_soc_top' to `<abc-temp-dir>/input.blif'..
 Warning: ABC: merged SCL conversion failed, falling back to liberty format
 ABC: conversion output:
-'C:\Users\DARSHA~1\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
+'<home>\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
 
 operable program or batch file.
 
@@ -67326,7 +67326,7 @@ No matching clock domain found. Not extracting any FF cells.
 34.60. Extracting gate netlist of module `\reset_controller' to `<abc-temp-dir>/input.blif'..
 Warning: ABC: merged SCL conversion failed, falling back to liberty format
 ABC: conversion output:
-'C:\Users\DARSHA~1\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
+'<home>\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
 
 operable program or batch file.
 
@@ -67338,7 +67338,7 @@ Extracted 29112 gates and 45536 wires to a netlist network with 16424 inputs and
 Running ABC script: <abc-temp-dir>/abc.script
 ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
 ABC: + read_blif <abc-temp-dir>/input.blif 
-ABC: + read_lib -w C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: + read_lib -w <repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
 ABC: Parsing finished successfully.  Parsing time =     0.27 sec
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
@@ -67434,7 +67434,7 @@ ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
-ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.83 sec
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "<repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.83 sec
 ABC: Memory =   16.01 MB. Time =     0.83 sec
 ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
 ABC: + strash 
@@ -67514,7 +67514,7 @@ Extracted 9548 gates and 17826 wires to a netlist network with 8278 inputs and 1
 Running ABC script: <abc-temp-dir>/abc.script
 ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
 ABC: + read_blif <abc-temp-dir>/input.blif 
-ABC: + read_lib -w C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: + read_lib -w <repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
 ABC: Parsing finished successfully.  Parsing time =     0.26 sec
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
@@ -67610,7 +67610,7 @@ ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
-ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.92 sec
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "<repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.92 sec
 ABC: Memory =   16.01 MB. Time =     0.92 sec
 ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
 ABC: + strash 
@@ -67685,7 +67685,7 @@ Extracted 5423 gates and 6463 wires to a netlist network with 1040 inputs and 10
 Running ABC script: <abc-temp-dir>/abc.script
 ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
 ABC: + read_blif <abc-temp-dir>/input.blif 
-ABC: + read_lib -w C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: + read_lib -w <repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
 ABC: Parsing finished successfully.  Parsing time =     0.31 sec
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
@@ -67781,7 +67781,7 @@ ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
-ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.90 sec
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "<repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.90 sec
 ABC: Memory =   16.01 MB. Time =     0.90 sec
 ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
 ABC: + strash 
@@ -67844,7 +67844,7 @@ Extracted 3023 gates and 3865 wires to a netlist network with 842 inputs and 768
 Running ABC script: <abc-temp-dir>/abc.script
 ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
 ABC: + read_blif <abc-temp-dir>/input.blif 
-ABC: + read_lib -w C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: + read_lib -w <repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
 ABC: Parsing finished successfully.  Parsing time =     0.29 sec
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
@@ -67940,7 +67940,7 @@ ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
-ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.88 sec
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "<repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.88 sec
 ABC: Memory =   16.01 MB. Time =     0.88 sec
 ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
 ABC: + strash 
@@ -67996,7 +67996,7 @@ Extracted 3379 gates and 4753 wires to a netlist network with 1374 inputs and 37
 Running ABC script: <abc-temp-dir>/abc.script
 ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
 ABC: + read_blif <abc-temp-dir>/input.blif 
-ABC: + read_lib -w C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: + read_lib -w <repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
 ABC: Parsing finished successfully.  Parsing time =     0.42 sec
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
@@ -68092,7 +68092,7 @@ ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
-ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.92 sec
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "<repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.92 sec
 ABC: Memory =   16.01 MB. Time =     0.92 sec
 ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
 ABC: + strash 
@@ -68174,7 +68174,7 @@ Extracted 2935 gates and 4543 wires to a netlist network with 1608 inputs and 41
 Running ABC script: <abc-temp-dir>/abc.script
 ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
 ABC: + read_blif <abc-temp-dir>/input.blif 
-ABC: + read_lib -w C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: + read_lib -w <repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
 ABC: Parsing finished successfully.  Parsing time =     0.41 sec
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
@@ -68270,7 +68270,7 @@ ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
-ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.85 sec
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "<repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.85 sec
 ABC: Memory =   16.01 MB. Time =     0.85 sec
 ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
 ABC: + strash 
@@ -68316,7 +68316,7 @@ Extracted 2080 gates and 2629 wires to a netlist network with 549 inputs and 512
 Running ABC script: <abc-temp-dir>/abc.script
 ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
 ABC: + read_blif <abc-temp-dir>/input.blif 
-ABC: + read_lib -w C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: + read_lib -w <repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
 ABC: Parsing finished successfully.  Parsing time =     0.21 sec
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
@@ -68412,7 +68412,7 @@ ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
-ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.79 sec
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "<repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.79 sec
 ABC: Memory =   16.01 MB. Time =     0.79 sec
 ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
 ABC: + strash 
@@ -68463,7 +68463,7 @@ Extracted 2316 gates and 3020 wires to a netlist network with 704 inputs and 443
 Running ABC script: <abc-temp-dir>/abc.script
 ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
 ABC: + read_blif <abc-temp-dir>/input.blif 
-ABC: + read_lib -w C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: + read_lib -w <repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
 ABC: Parsing finished successfully.  Parsing time =     0.33 sec
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
@@ -68559,7 +68559,7 @@ ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
-ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.92 sec
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "<repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.92 sec
 ABC: Memory =   16.01 MB. Time =     0.92 sec
 ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
 ABC: + strash 
@@ -68646,7 +68646,7 @@ Extracted 2018 gates and 2452 wires to a netlist network with 434 inputs and 321
 Running ABC script: <abc-temp-dir>/abc.script
 ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
 ABC: + read_blif <abc-temp-dir>/input.blif 
-ABC: + read_lib -w C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: + read_lib -w <repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
 ABC: Parsing finished successfully.  Parsing time =     0.50 sec
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
@@ -68742,7 +68742,7 @@ ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
-ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     1.06 sec
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "<repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     1.06 sec
 ABC: Memory =   16.01 MB. Time =     1.06 sec
 ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
 ABC: + strash 
@@ -68825,7 +68825,7 @@ Extracted 1216 gates and 1284 wires to a netlist network with 68 inputs and 32 o
 Running ABC script: <abc-temp-dir>/abc.script
 ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
 ABC: + read_blif <abc-temp-dir>/input.blif 
-ABC: + read_lib -w C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: + read_lib -w <repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
 ABC: Parsing finished successfully.  Parsing time =     0.53 sec
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
@@ -68921,7 +68921,7 @@ ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
-ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     1.83 sec
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "<repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     1.83 sec
 ABC: Memory =   16.01 MB. Time =     1.83 sec
 ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
 ABC: + strash 
@@ -69001,7 +69001,7 @@ Extracted 1069 gates and 1254 wires to a netlist network with 185 inputs and 172
 Running ABC script: <abc-temp-dir>/abc.script
 ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
 ABC: + read_blif <abc-temp-dir>/input.blif 
-ABC: + read_lib -w C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: + read_lib -w <repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
 ABC: Parsing finished successfully.  Parsing time =     0.32 sec
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
@@ -69097,7 +69097,7 @@ ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
-ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     1.07 sec
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "<repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     1.07 sec
 ABC: Memory =   16.01 MB. Time =     1.07 sec
 ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
 ABC: + strash 
@@ -69175,7 +69175,7 @@ Extracted 899 gates and 1164 wires to a netlist network with 265 inputs and 221 
 Running ABC script: <abc-temp-dir>/abc.script
 ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
 ABC: + read_blif <abc-temp-dir>/input.blif 
-ABC: + read_lib -w C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: + read_lib -w <repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
 ABC: Parsing finished successfully.  Parsing time =     0.48 sec
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
@@ -69271,7 +69271,7 @@ ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
-ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.96 sec
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "<repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.96 sec
 ABC: Memory =   16.01 MB. Time =     0.96 sec
 ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
 ABC: + strash 
@@ -69329,7 +69329,7 @@ Extracted 645 gates and 1162 wires to a netlist network with 517 inputs and 288 
 Running ABC script: <abc-temp-dir>/abc.script
 ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
 ABC: + read_blif <abc-temp-dir>/input.blif 
-ABC: + read_lib -w C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: + read_lib -w <repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
 ABC: Parsing finished successfully.  Parsing time =     0.48 sec
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
@@ -69425,7 +69425,7 @@ ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
-ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     1.57 sec
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "<repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     1.57 sec
 ABC: Memory =   16.01 MB. Time =     1.57 sec
 ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
 ABC: + strash 
@@ -69469,7 +69469,7 @@ Extracted 628 gates and 664 wires to a netlist network with 36 inputs and 20 out
 Running ABC script: <abc-temp-dir>/abc.script
 ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
 ABC: + read_blif <abc-temp-dir>/input.blif 
-ABC: + read_lib -w C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: + read_lib -w <repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
 ABC: Parsing finished successfully.  Parsing time =     0.48 sec
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
@@ -69565,7 +69565,7 @@ ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
-ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     1.00 sec
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "<repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     1.00 sec
 ABC: Memory =   16.01 MB. Time =     1.00 sec
 ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
 ABC: + strash 
@@ -69626,7 +69626,7 @@ Extracted 312 gates and 840 wires to a netlist network with 528 inputs and 263 o
 Running ABC script: <abc-temp-dir>/abc.script
 ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
 ABC: + read_blif <abc-temp-dir>/input.blif 
-ABC: + read_lib -w C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: + read_lib -w <repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
 ABC: Parsing finished successfully.  Parsing time =     0.44 sec
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
@@ -69722,7 +69722,7 @@ ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
-ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.97 sec
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "<repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.97 sec
 ABC: Memory =   16.01 MB. Time =     0.97 sec
 ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
 ABC: + strash 
@@ -69757,7 +69757,7 @@ Extracted 288 gates and 774 wires to a netlist network with 486 inputs and 242 o
 Running ABC script: <abc-temp-dir>/abc.script
 ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
 ABC: + read_blif <abc-temp-dir>/input.blif 
-ABC: + read_lib -w C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: + read_lib -w <repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
 ABC: Parsing finished successfully.  Parsing time =     0.37 sec
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
@@ -69853,7 +69853,7 @@ ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
-ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.86 sec
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "<repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.86 sec
 ABC: Memory =   16.01 MB. Time =     0.86 sec
 ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
 ABC: + strash 
@@ -69888,7 +69888,7 @@ Extracted 492 gates and 529 wires to a netlist network with 37 inputs and 8 outp
 Running ABC script: <abc-temp-dir>/abc.script
 ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
 ABC: + read_blif <abc-temp-dir>/input.blif 
-ABC: + read_lib -w C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: + read_lib -w <repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
 ABC: Parsing finished successfully.  Parsing time =     0.46 sec
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
@@ -69984,7 +69984,7 @@ ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
-ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     1.70 sec
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "<repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     1.70 sec
 ABC: Memory =   16.01 MB. Time =     1.70 sec
 ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
 ABC: + strash 
@@ -70059,7 +70059,7 @@ Extracted 353 gates and 613 wires to a netlist network with 260 inputs and 83 ou
 Running ABC script: <abc-temp-dir>/abc.script
 ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
 ABC: + read_blif <abc-temp-dir>/input.blif 
-ABC: + read_lib -w C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: + read_lib -w <repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
 ABC: Parsing finished successfully.  Parsing time =     0.37 sec
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
@@ -70155,7 +70155,7 @@ ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
-ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     1.03 sec
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "<repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     1.03 sec
 ABC: Memory =   16.01 MB. Time =     1.03 sec
 ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
 ABC: + strash 
@@ -70203,7 +70203,7 @@ Extracted 263 gates and 328 wires to a netlist network with 65 inputs and 32 out
 Running ABC script: <abc-temp-dir>/abc.script
 ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
 ABC: + read_blif <abc-temp-dir>/input.blif 
-ABC: + read_lib -w C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: + read_lib -w <repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
 ABC: Parsing finished successfully.  Parsing time =     0.38 sec
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
@@ -70299,7 +70299,7 @@ ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
-ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.97 sec
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "<repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.97 sec
 ABC: Memory =   16.01 MB. Time =     0.97 sec
 ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
 ABC: + strash 
@@ -70352,7 +70352,7 @@ Extracted 104 gates and 311 wires to a netlist network with 207 inputs and 104 o
 Running ABC script: <abc-temp-dir>/abc.script
 ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
 ABC: + read_blif <abc-temp-dir>/input.blif 
-ABC: + read_lib -w C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: + read_lib -w <repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
 ABC: Parsing finished successfully.  Parsing time =     0.81 sec
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
@@ -70448,7 +70448,7 @@ ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
-ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     1.34 sec
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "<repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     1.34 sec
 ABC: Memory =   16.01 MB. Time =     1.34 sec
 ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
 ABC: + strash 
@@ -70479,7 +70479,7 @@ Extracted 101 gates and 235 wires to a netlist network with 134 inputs and 66 ou
 Running ABC script: <abc-temp-dir>/abc.script
 ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
 ABC: + read_blif <abc-temp-dir>/input.blif 
-ABC: + read_lib -w C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: + read_lib -w <repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
 ABC: Parsing finished successfully.  Parsing time =     0.64 sec
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
@@ -70575,7 +70575,7 @@ ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
-ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     1.32 sec
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "<repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     1.32 sec
 ABC: Memory =   16.01 MB. Time =     1.32 sec
 ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
 ABC: + strash 
@@ -70610,7 +70610,7 @@ Extracted 154 gates and 186 wires to a netlist network with 32 inputs and 24 out
 Running ABC script: <abc-temp-dir>/abc.script
 ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
 ABC: + read_blif <abc-temp-dir>/input.blif 
-ABC: + read_lib -w C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: + read_lib -w <repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
 ABC: Parsing finished successfully.  Parsing time =     0.47 sec
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
@@ -70706,7 +70706,7 @@ ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
-ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     1.35 sec
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "<repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     1.35 sec
 ABC: Memory =   16.01 MB. Time =     1.35 sec
 ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
 ABC: + strash 
@@ -70768,7 +70768,7 @@ Extracted 73 gates and 147 wires to a netlist network with 74 inputs and 36 outp
 Running ABC script: <abc-temp-dir>/abc.script
 ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
 ABC: + read_blif <abc-temp-dir>/input.blif 
-ABC: + read_lib -w C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: + read_lib -w <repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
 ABC: Parsing finished successfully.  Parsing time =     0.43 sec
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
@@ -70864,7 +70864,7 @@ ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
-ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     1.04 sec
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "<repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     1.04 sec
 ABC: Memory =   16.01 MB. Time =     1.04 sec
 ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
 ABC: + strash 
@@ -70896,7 +70896,7 @@ Extracted 67 gates and 99 wires to a netlist network with 32 inputs and 31 outpu
 Running ABC script: <abc-temp-dir>/abc.script
 ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
 ABC: + read_blif <abc-temp-dir>/input.blif 
-ABC: + read_lib -w C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: + read_lib -w <repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
 ABC: Parsing finished successfully.  Parsing time =     0.49 sec
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
@@ -70992,7 +70992,7 @@ ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
-ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.95 sec
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "<repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.95 sec
 ABC: Memory =   16.01 MB. Time =     0.95 sec
 ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
 ABC: + strash 
@@ -71043,7 +71043,7 @@ Extracted 52 gates and 72 wires to a netlist network with 20 inputs and 8 output
 Running ABC script: <abc-temp-dir>/abc.script
 ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
 ABC: + read_blif <abc-temp-dir>/input.blif 
-ABC: + read_lib -w C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: + read_lib -w <repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
 ABC: Parsing finished successfully.  Parsing time =     0.52 sec
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
@@ -71139,7 +71139,7 @@ ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
-ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     1.17 sec
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "<repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     1.17 sec
 ABC: Memory =   16.01 MB. Time =     1.17 sec
 ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
 ABC: + strash 
@@ -71181,7 +71181,7 @@ Extracted 54 gates and 78 wires to a netlist network with 24 inputs and 4 output
 Running ABC script: <abc-temp-dir>/abc.script
 ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
 ABC: + read_blif <abc-temp-dir>/input.blif 
-ABC: + read_lib -w C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: + read_lib -w <repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
 ABC: Parsing finished successfully.  Parsing time =     0.33 sec
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
@@ -71277,7 +71277,7 @@ ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
-ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.90 sec
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "<repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.90 sec
 ABC: Memory =   16.01 MB. Time =     0.90 sec
 ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
 ABC: + strash 
@@ -71313,7 +71313,7 @@ Extracted 42 gates and 63 wires to a netlist network with 21 inputs and 1 output
 Running ABC script: <abc-temp-dir>/abc.script
 ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
 ABC: + read_blif <abc-temp-dir>/input.blif 
-ABC: + read_lib -w C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: + read_lib -w <repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
 ABC: Parsing finished successfully.  Parsing time =     0.34 sec
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
@@ -71409,7 +71409,7 @@ ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
-ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.97 sec
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "<repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.97 sec
 ABC: Memory =   16.01 MB. Time =     0.97 sec
 ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
 ABC: + strash 
@@ -71453,7 +71453,7 @@ Extracted 3 gates and 6 wires to a netlist network with 3 inputs and 2 outputs.
 Running ABC script: <abc-temp-dir>/abc.script
 ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
 ABC: + read_blif <abc-temp-dir>/input.blif 
-ABC: + read_lib -w C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: + read_lib -w <repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
 ABC: Parsing finished successfully.  Parsing time =     0.35 sec
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
 ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
@@ -71549,7 +71549,7 @@ ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
 ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
-ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.96 sec
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "<repo>/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.96 sec
 ABC: Memory =   16.01 MB. Time =     0.96 sec
 ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
 ABC: + strash 
@@ -71618,32 +71618,32 @@ Warnings: 29 unique messages, 117 total
 End of script. Logfile hash: c0157f19bf
 Yosys 0.72+34 (git sha1 f91aacab1, Release, GNU /usr/bin/x86_64-w64-mingw32-g++ 15.2.1)
 Time spent: 1% 64x opt_expr (0 sec), 1% 57x read_verilog (0 sec), ...
-C:\Users\DARSHA~1\AppData\Local\Temp\\yosys-abc-AyaoGG\output.blif - The process cannot access the file because it is being used by another process.
-C:\Users\DARSHA~1\AppData\Local\Temp\\yosys-abc-gUoUF9\output.blif - The process cannot access the file because it is being used by another process.
-C:\Users\DARSHA~1\AppData\Local\Temp\\yosys-abc-t75zGN\output.blif - The process cannot access the file because it is being used by another process.
-C:\Users\DARSHA~1\AppData\Local\Temp\\yosys-abc-e3gxEO\output.blif - The process cannot access the file because it is being used by another process.
-C:\Users\DARSHA~1\AppData\Local\Temp\\yosys-abc-lOBVr7\output.blif - The process cannot access the file because it is being used by another process.
-C:\Users\DARSHA~1\AppData\Local\Temp\\yosys-abc-6kb0Ef\output.blif - The process cannot access the file because it is being used by another process.
-C:\Users\DARSHA~1\AppData\Local\Temp\\yosys-abc-3ngU1s\output.blif - The process cannot access the file because it is being used by another process.
-C:\Users\DARSHA~1\AppData\Local\Temp\\yosys-abc-RixnkA\output.blif - The process cannot access the file because it is being used by another process.
-C:\Users\DARSHA~1\AppData\Local\Temp\\yosys-abc-HMsA7j\output.blif - The process cannot access the file because it is being used by another process.
-C:\Users\DARSHA~1\AppData\Local\Temp\\yosys-abc-TzuyQz\output.blif - The process cannot access the file because it is being used by another process.
-C:\Users\DARSHA~1\AppData\Local\Temp\\yosys-abc-aQuZXK\output.blif - The process cannot access the file because it is being used by another process.
-C:\Users\DARSHA~1\AppData\Local\Temp\\yosys-abc-JHkJeJ\output.blif - The process cannot access the file because it is being used by another process.
-C:\Users\DARSHA~1\AppData\Local\Temp\\yosys-abc-jn1hLk\output.blif - The process cannot access the file because it is being used by another process.
-C:\Users\DARSHA~1\AppData\Local\Temp\\yosys-abc-eFixWe\output.blif - The process cannot access the file because it is being used by another process.
-C:\Users\DARSHA~1\AppData\Local\Temp\\yosys-abc-qn78US\output.blif - The process cannot access the file because it is being used by another process.
-C:\Users\DARSHA~1\AppData\Local\Temp\\yosys-abc-26pBC7\output.blif - The process cannot access the file because it is being used by another process.
-C:\Users\DARSHA~1\AppData\Local\Temp\\yosys-abc-Cl10Qx\output.blif - The process cannot access the file because it is being used by another process.
-C:\Users\DARSHA~1\AppData\Local\Temp\\yosys-abc-LrDpw8\output.blif - The process cannot access the file because it is being used by another process.
-C:\Users\DARSHA~1\AppData\Local\Temp\\yosys-abc-kgiVHs\output.blif - The process cannot access the file because it is being used by another process.
-C:\Users\DARSHA~1\AppData\Local\Temp\\yosys-abc-7dC2q2\output.blif - The process cannot access the file because it is being used by another process.
-C:\Users\DARSHA~1\AppData\Local\Temp\\yosys-abc-rTYG8N\output.blif - The process cannot access the file because it is being used by another process.
-C:\Users\DARSHA~1\AppData\Local\Temp\\yosys-abc-w0e7wL\output.blif - The process cannot access the file because it is being used by another process.
-C:\Users\DARSHA~1\AppData\Local\Temp\\yosys-abc-DQVfIF\output.blif - The process cannot access the file because it is being used by another process.
-C:\Users\DARSHA~1\AppData\Local\Temp\\yosys-abc-TzfR6X\output.blif - The process cannot access the file because it is being used by another process.
-C:\Users\DARSHA~1\AppData\Local\Temp\\yosys-abc-M06sHN\output.blif - The process cannot access the file because it is being used by another process.
-C:\Users\DARSHA~1\AppData\Local\Temp\\yosys-abc-GY4aBa\output.blif - The process cannot access the file because it is being used by another process.
-C:\Users\DARSHA~1\AppData\Local\Temp\\yosys-abc-PW98Zl\output.blif - The process cannot access the file because it is being used by another process.
-C:\Users\DARSHA~1\AppData\Local\Temp\\yosys-abc-tSQcSr\output.blif - The process cannot access the file because it is being used by another process.
-C:\Users\DARSHA~1\AppData\Local\Temp\\yosys-abc-gdEXLQ\output.blif - The process cannot access the file because it is being used by another process.
+<home>\AppData\Local\Temp\\yosys-abc-AyaoGG\output.blif - The process cannot access the file because it is being used by another process.
+<home>\AppData\Local\Temp\\yosys-abc-gUoUF9\output.blif - The process cannot access the file because it is being used by another process.
+<home>\AppData\Local\Temp\\yosys-abc-t75zGN\output.blif - The process cannot access the file because it is being used by another process.
+<home>\AppData\Local\Temp\\yosys-abc-e3gxEO\output.blif - The process cannot access the file because it is being used by another process.
+<home>\AppData\Local\Temp\\yosys-abc-lOBVr7\output.blif - The process cannot access the file because it is being used by another process.
+<home>\AppData\Local\Temp\\yosys-abc-6kb0Ef\output.blif - The process cannot access the file because it is being used by another process.
+<home>\AppData\Local\Temp\\yosys-abc-3ngU1s\output.blif - The process cannot access the file because it is being used by another process.
+<home>\AppData\Local\Temp\\yosys-abc-RixnkA\output.blif - The process cannot access the file because it is being used by another process.
+<home>\AppData\Local\Temp\\yosys-abc-HMsA7j\output.blif - The process cannot access the file because it is being used by another process.
+<home>\AppData\Local\Temp\\yosys-abc-TzuyQz\output.blif - The process cannot access the file because it is being used by another process.
+<home>\AppData\Local\Temp\\yosys-abc-aQuZXK\output.blif - The process cannot access the file because it is being used by another process.
+<home>\AppData\Local\Temp\\yosys-abc-JHkJeJ\output.blif - The process cannot access the file because it is being used by another process.
+<home>\AppData\Local\Temp\\yosys-abc-jn1hLk\output.blif - The process cannot access the file because it is being used by another process.
+<home>\AppData\Local\Temp\\yosys-abc-eFixWe\output.blif - The process cannot access the file because it is being used by another process.
+<home>\AppData\Local\Temp\\yosys-abc-qn78US\output.blif - The process cannot access the file because it is being used by another process.
+<home>\AppData\Local\Temp\\yosys-abc-26pBC7\output.blif - The process cannot access the file because it is being used by another process.
+<home>\AppData\Local\Temp\\yosys-abc-Cl10Qx\output.blif - The process cannot access the file because it is being used by another process.
+<home>\AppData\Local\Temp\\yosys-abc-LrDpw8\output.blif - The process cannot access the file because it is being used by another process.
+<home>\AppData\Local\Temp\\yosys-abc-kgiVHs\output.blif - The process cannot access the file because it is being used by another process.
+<home>\AppData\Local\Temp\\yosys-abc-7dC2q2\output.blif - The process cannot access the file because it is being used by another process.
+<home>\AppData\Local\Temp\\yosys-abc-rTYG8N\output.blif - The process cannot access the file because it is being used by another process.
+<home>\AppData\Local\Temp\\yosys-abc-w0e7wL\output.blif - The process cannot access the file because it is being used by another process.
+<home>\AppData\Local\Temp\\yosys-abc-DQVfIF\output.blif - The process cannot access the file because it is being used by another process.
+<home>\AppData\Local\Temp\\yosys-abc-TzfR6X\output.blif - The process cannot access the file because it is being used by another process.
+<home>\AppData\Local\Temp\\yosys-abc-M06sHN\output.blif - The process cannot access the file because it is being used by another process.
+<home>\AppData\Local\Temp\\yosys-abc-GY4aBa\output.blif - The process cannot access the file because it is being used by another process.
+<home>\AppData\Local\Temp\\yosys-abc-PW98Zl\output.blif - The process cannot access the file because it is being used by another process.
+<home>\AppData\Local\Temp\\yosys-abc-tSQcSr\output.blif - The process cannot access the file because it is being used by another process.
+<home>\AppData\Local\Temp\\yosys-abc-gdEXLQ\output.blif - The process cannot access the file because it is being used by another process.

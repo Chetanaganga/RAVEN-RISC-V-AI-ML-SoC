@@ -1,10 +1,10 @@
-vvp -n C:\Users\Darshan Gowda\Processor_AIML_SoC\build\sim\tb_soc.vvp +name=alu_test +imem=C:\Users\Darshan Gowda\Processor_AIML_SoC\build\sw\alu_test\alu_test.imem.hex +dmem=C:\Users\Darshan Gowda\Processor_AIML_SoC\build\sw\alu_test\alu_test.dmem.hex +cov=C:\Users\Darshan Gowda\Processor_AIML_SoC\verification\results\logs\soc_coverage.txt
+vvp -n <repo>\build\sim\tb_soc.vvp +name=alu_test +imem=<repo>\build\sw\alu_test\alu_test.imem.hex +dmem=<repo>\build\sw\alu_test\alu_test.dmem.hex +cov=<repo>\verification\results\logs\soc_coverage.txt
 
-WARNING: C:\Users\Darshan Gowda\Processor_AIML_SoC\verification\testbench\tb_raven_soc.sv:168: $readmemh(C:\Users\Darshan Gowda\Processor_AIML_SoC\build\sw\alu_test\alu_test.imem.hex): Not enough words in the file for the requested range [0:511].
-WARNING: C:\Users\Darshan Gowda\Processor_AIML_SoC\verification\testbench\tb_raven_soc.sv:170: $readmemh(C:\Users\Darshan Gowda\Processor_AIML_SoC\build\sw\alu_test\alu_test.dmem.hex): Not enough words in the file for the requested range [0:255].
+WARNING: <repo>\verification\testbench\tb_raven_soc.sv:168: $readmemh(<repo>\build\sw\alu_test\alu_test.imem.hex): Not enough words in the file for the requested range [0:511].
+WARNING: <repo>\verification\testbench\tb_raven_soc.sv:170: $readmemh(<repo>\build\sw\alu_test\alu_test.dmem.hex): Not enough words in the file for the requested range [0:255].
 ------------------------------------------------------------------
 RESULT alu_test PASS status=0x00000001 cycles=143 instret=138 CPI=1.036 assert_errors=0 stack_errors=0          
   pipeline: load_use=0 redirects=2 freeze=0 fwd[a:mem=14 wb=3 b:mem=34 wb=8]
   traps: irq=0 exc=0 mret=0 | accel: ops=0 int8=0 relu=0 bias=0 err=0 dma_rd=0 dma_wr=0 busy_cycles=0
 ------------------------------------------------------------------
-C:\Users\Darshan Gowda\Processor_AIML_SoC\verification\testbench\tb_raven_soc.sv:236: $finish called at 16895000 (1ps)
+<repo>\verification\testbench\tb_raven_soc.sv:236: $finish called at 16895000 (1ps)

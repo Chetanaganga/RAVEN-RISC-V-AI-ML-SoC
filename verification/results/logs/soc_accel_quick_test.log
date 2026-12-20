@@ -1,10 +1,10 @@
-vvp -n C:\Users\Darshan Gowda\Processor_AIML_SoC\build\sim\tb_soc.vvp +name=accel_quick_test +imem=C:\Users\Darshan Gowda\Processor_AIML_SoC\build\sw\accel_quick_test\accel_quick_test.imem.hex +dmem=C:\Users\Darshan Gowda\Processor_AIML_SoC\build\sw\accel_quick_test\accel_quick_test.dmem.hex +cov=C:\Users\Darshan Gowda\Processor_AIML_SoC\verification\results\logs\soc_coverage.txt
+vvp -n <repo>\build\sim\tb_soc.vvp +name=accel_quick_test +imem=<repo>\build\sw\accel_quick_test\accel_quick_test.imem.hex +dmem=<repo>\build\sw\accel_quick_test\accel_quick_test.dmem.hex +cov=<repo>\verification\results\logs\soc_coverage.txt
 
-WARNING: C:\Users\Darshan Gowda\Processor_AIML_SoC\verification\testbench\tb_raven_soc.sv:168: $readmemh(C:\Users\Darshan Gowda\Processor_AIML_SoC\build\sw\accel_quick_test\accel_quick_test.imem.hex): Not enough words in the file for the requested range [0:511].
-WARNING: C:\Users\Darshan Gowda\Processor_AIML_SoC\verification\testbench\tb_raven_soc.sv:170: $readmemh(C:\Users\Darshan Gowda\Processor_AIML_SoC\build\sw\accel_quick_test\accel_quick_test.dmem.hex): Not enough words in the file for the requested range [0:255].
+WARNING: <repo>\verification\testbench\tb_raven_soc.sv:168: $readmemh(<repo>\build\sw\accel_quick_test\accel_quick_test.imem.hex): Not enough words in the file for the requested range [0:511].
+WARNING: <repo>\verification\testbench\tb_raven_soc.sv:170: $readmemh(<repo>\build\sw\accel_quick_test\accel_quick_test.dmem.hex): Not enough words in the file for the requested range [0:255].
 ------------------------------------------------------------------
 RESULT accel_quick_test PASS status=0x00000001 cycles=1498 instret=1013 CPI=1.479 assert_errors=0 stack_errors=0          
   pipeline: load_use=88 redirects=198 freeze=0 fwd[a:mem=213 wb=160 b:mem=91 wb=0]
   traps: irq=0 exc=0 mret=0 | accel: ops=3 int8=2 relu=2 bias=3 err=0 dma_rd=120 dma_wr=96 busy_cycles=312
 ------------------------------------------------------------------
-C:\Users\Darshan Gowda\Processor_AIML_SoC\verification\testbench\tb_raven_soc.sv:236: $finish called at 30445000 (1ps)
+<repo>\verification\testbench\tb_raven_soc.sv:236: $finish called at 30445000 (1ps)

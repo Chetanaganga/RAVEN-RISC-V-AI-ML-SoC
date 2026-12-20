@@ -1,5 +1,5 @@
-vvp -n C:\Users\Darshan Gowda\Processor_AIML_SoC\build\sim\tb_unit.vvp
+vvp -n <repo>\build\sim\tb_unit.vvp
 
 mac_unit: 262144 checks
 UNIT RESULT PASS : 410144 checks, 0 errors
-C:\Users\Darshan Gowda\Processor_AIML_SoC\verification\testbench\tb_unit_datapath.sv:105: $finish called at 410144000 (1ps)
+<repo>\verification\testbench\tb_unit_datapath.sv:105: $finish called at 410144000 (1ps)

@@ -1,6 +1,6 @@
-vvp -n C:\Users\Darshan Gowda\Processor_AIML_SoC\build\gls\tb_gls.vvp +name=hazard_test +imem=C:\Users\Darshan Gowda\Processor_AIML_SoC\build\sw\hazard_test\hazard_test.imem.hex +dmem=C:\Users\Darshan Gowda\Processor_AIML_SoC\build\sw\hazard_test\hazard_test.dmem.hex +timeout=400000
+vvp -n <repo>\build\gls\tb_gls.vvp +name=hazard_test +imem=<repo>\build\sw\hazard_test\hazard_test.imem.hex +dmem=<repo>\build\sw\hazard_test\hazard_test.dmem.hex +timeout=400000
 
-WARNING: C:\Users\Darshan Gowda\Processor_AIML_SoC\verification\testbench\tb_gls.sv:47: $readmemh(C:\Users\Darshan Gowda\Processor_AIML_SoC\build\sw\hazard_test\hazard_test.imem.hex): Not enough words in the file for the requested range [0:511].
-WARNING: C:\Users\Darshan Gowda\Processor_AIML_SoC\verification\testbench\tb_gls.sv:48: $readmemh(C:\Users\Darshan Gowda\Processor_AIML_SoC\build\sw\hazard_test\hazard_test.dmem.hex): Not enough words in the file for the requested range [0:255].
+WARNING: <repo>\verification\testbench\tb_gls.sv:47: $readmemh(<repo>\build\sw\hazard_test\hazard_test.imem.hex): Not enough words in the file for the requested range [0:511].
+WARNING: <repo>\verification\testbench\tb_gls.sv:48: $readmemh(<repo>\build\sw\hazard_test\hazard_test.dmem.hex): Not enough words in the file for the requested range [0:255].
 GLS RESULT hazard_test PASS cycles=151 gpio=0x00 acc_busy_cycles=0          
-C:\Users\Darshan Gowda\Processor_AIML_SoC\verification\testbench\tb_gls.sv:67: $finish called at 67820000 (1ps)
+<repo>\verification\testbench\tb_gls.sv:67: $finish called at 67820000 (1ps)

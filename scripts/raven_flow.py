@@ -49,12 +49,23 @@ def need(tool: str) -> str:
     return path
 
 
+def _scrub(text: str) -> str:
+    """Make logs machine-independent: replace local absolute paths of the
+    repository, home directory and temp directory with placeholders."""
+    subs = [(str(ROOT), "<repo>"), (str(short_path(ROOT)), "<repo>"),
+            (str(Path.home()), "<home>"), (str(short_path(Path.home())), "<home>")]
+    for a, b in subs:
+        if a and a != ".":
+            text = text.replace(a, b).replace(a.replace("\\", "/"), b)
+    return text
+
+
 def run(cmd: list[str], log: Path | None = None, cwd: Path | None = None, check: bool = True,
         env: dict | None = None) -> subprocess.CompletedProcess:
     r = subprocess.run([str(c) for c in cmd], capture_output=True, text=True, cwd=cwd, env=env)
     if log:
         log.parent.mkdir(parents=True, exist_ok=True)
-        log.write_text(" ".join(str(c) for c in cmd) + "\n\n" + r.stdout + r.stderr)
+        log.write_text(_scrub(" ".join(str(c) for c in cmd) + "\n\n" + r.stdout + r.stderr))
     if check and r.returncode != 0:
         print(r.stdout[-3000:] + r.stderr[-3000:])
         sys.exit(f"ERROR: command failed ({r.returncode}): {' '.join(str(c) for c in cmd[:3])} ...")

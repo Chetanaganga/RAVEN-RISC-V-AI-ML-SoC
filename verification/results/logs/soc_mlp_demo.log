@@ -1,10 +1,10 @@
-vvp -n C:\Users\Darshan Gowda\Processor_AIML_SoC\build\sim\tb_soc.vvp +name=mlp_demo +imem=C:\Users\Darshan Gowda\Processor_AIML_SoC\build\sw\mlp_demo\mlp_demo.imem.hex +dmem=C:\Users\Darshan Gowda\Processor_AIML_SoC\build\sw\mlp_demo\mlp_demo.dmem.hex +stack_limit=000102a8 +dump=C:\Users\Darshan Gowda\Processor_AIML_SoC\build\sw\mlp_demo\dmem_dump.hex +cov=C:\Users\Darshan Gowda\Processor_AIML_SoC\verification\results\logs\soc_coverage.txt
+vvp -n <repo>\build\sim\tb_soc.vvp +name=mlp_demo +imem=<repo>\build\sw\mlp_demo\mlp_demo.imem.hex +dmem=<repo>\build\sw\mlp_demo\mlp_demo.dmem.hex +stack_limit=000102a8 +dump=<repo>\build\sw\mlp_demo\dmem_dump.hex +cov=<repo>\verification\results\logs\soc_coverage.txt
 
-WARNING: C:\Users\Darshan Gowda\Processor_AIML_SoC\verification\testbench\tb_raven_soc.sv:168: $readmemh(C:\Users\Darshan Gowda\Processor_AIML_SoC\build\sw\mlp_demo\mlp_demo.imem.hex): Not enough words in the file for the requested range [0:511].
-WARNING: C:\Users\Darshan Gowda\Processor_AIML_SoC\verification\testbench\tb_raven_soc.sv:170: $readmemh(C:\Users\Darshan Gowda\Processor_AIML_SoC\build\sw\mlp_demo\mlp_demo.dmem.hex): Not enough words in the file for the requested range [0:255].
+WARNING: <repo>\verification\testbench\tb_raven_soc.sv:168: $readmemh(<repo>\build\sw\mlp_demo\mlp_demo.imem.hex): Not enough words in the file for the requested range [0:511].
+WARNING: <repo>\verification\testbench\tb_raven_soc.sv:170: $readmemh(<repo>\build\sw\mlp_demo\mlp_demo.dmem.hex): Not enough words in the file for the requested range [0:255].
 ------------------------------------------------------------------
 RESULT mlp_demo PASS status=0x00000001 cycles=181821 instret=131592 CPI=1.382 assert_errors=0 stack_errors=0          
   pipeline: load_use=478 redirects=24875 freeze=0 fwd[a:mem=19549 wb=20082 b:mem=3048 wb=762]
   traps: irq=0 exc=0 mret=0 | accel: ops=2 int8=1 relu=1 bias=2 err=0 dma_rd=80 dma_wr=80 busy_cycles=224
 ------------------------------------------------------------------
-C:\Users\Darshan Gowda\Processor_AIML_SoC\verification\testbench\tb_raven_soc.sv:236: $finish called at 1833675000 (1ps)
+<repo>\verification\testbench\tb_raven_soc.sv:236: $finish called at 1833675000 (1ps)
