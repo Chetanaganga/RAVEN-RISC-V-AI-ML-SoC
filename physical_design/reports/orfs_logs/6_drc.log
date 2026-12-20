@@ -1,0 +1,4 @@
+Reading results/sky130hd/raven/base/6_final.gds ..
+    6.7s DRC section
+    6.7s BEOL section
+Elapsed time: 17:09.75[h:]min:sec. CPU time: user 1541.65 sys 12.86 (150%). Peak memory: 14554024KB.

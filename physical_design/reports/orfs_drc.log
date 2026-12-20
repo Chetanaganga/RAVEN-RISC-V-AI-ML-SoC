@@ -1,0 +1,9 @@
+make: Entering directory '/OpenROAD-flow-scripts/flow'
+/opt/orfs-python/bin/python3 /OpenROAD-flow-scripts/flow/scripts/run_command.py --log /OpenROAD-flow-scripts/flow/logs/sky130hd/raven/base/6_drc.log --tee -- \
+         /opt/orfs-python/bin/python3 /OpenROAD-flow-scripts/flow/util/klayout_drc.py --deck=/OpenROAD-flow-scripts/flow/platforms/sky130hd/drc/sky130hd_drc.py --in-gds=results/sky130hd/raven/base/6_final.gds --report-file=/OpenROAD-flow-scripts/flow/reports/sky130hd/raven/base/6_drc.lyrdb
+Reading results/sky130hd/raven/base/6_final.gds ..
+    6.7s DRC section
+    6.7s BEOL section
+Elapsed time: 17:09.75[h:]min:sec. CPU time: user 1541.65 sys 12.86 (150%). Peak memory: 14554024KB.
+make: *** [Makefile:813: reports/sky130hd/raven/base/6_drc.lyrdb] Error 247
+make: Leaving directory '/OpenROAD-flow-scripts/flow'

@@ -1,0 +1,4 @@
+flow_status=0
+drc_run=failed_or_timeout
+lvs_run=skipped
+wall_time_s=7193

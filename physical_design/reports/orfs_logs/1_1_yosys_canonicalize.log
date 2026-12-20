@@ -1,0 +1,135 @@
+Yosys 0.68+post (git sha1 a5af9d690, Release, GNU /usr/local/bin/wrapped-cc/g++ 15.2.0)
+Using ABC speed script.
+1. Executing Liberty frontend: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+2. Executing Liberty frontend: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+3. Executing Verilog-2005 frontend: /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/pkg/raven_pkg.sv
+4. Executing Verilog-2005 frontend: /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/cpu/alu.sv
+5. Executing Verilog-2005 frontend: /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/cpu/register_file.sv
+6. Executing Verilog-2005 frontend: /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/cpu/control_unit.sv
+7. Executing Verilog-2005 frontend: /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/cpu/instruction_decoder.sv
+8. Executing Verilog-2005 frontend: /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/cpu/hazard_unit.sv
+9. Executing Verilog-2005 frontend: /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/cpu/forwarding_unit.sv
+10. Executing Verilog-2005 frontend: /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/cpu/csr_unit.sv
+11. Executing Verilog-2005 frontend: /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/cpu/pipeline_registers.sv
+12. Executing Verilog-2005 frontend: /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/cpu/riscv_core.sv
+13. Executing Verilog-2005 frontend: /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/memory/instruction_memory.sv
+14. Executing Verilog-2005 frontend: /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/memory/data_memory.sv
+15. Executing Verilog-2005 frontend: /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/memory/activation_buffer.sv
+16. Executing Verilog-2005 frontend: /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/memory/weight_buffer.sv
+17. Executing Verilog-2005 frontend: /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/memory/result_buffer.sv
+18. Executing Verilog-2005 frontend: /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/accelerator/mac_unit.sv
+19. Executing Verilog-2005 frontend: /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/accelerator/processing_element.sv
+20. Executing Verilog-2005 frontend: /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/accelerator/systolic_array.sv
+21. Executing Verilog-2005 frontend: /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/accelerator/activation_unit.sv
+22. Executing Verilog-2005 frontend: /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/accelerator/quantization_unit.sv
+23. Executing Verilog-2005 frontend: /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/accelerator/accelerator_controller.sv
+24. Executing Verilog-2005 frontend: /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/accelerator/ai_accelerator.sv
+25. Executing Verilog-2005 frontend: /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/interconnect/register_interface.sv
+26. Executing Verilog-2005 frontend: /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/interconnect/memory_bus.sv
+27. Executing Verilog-2005 frontend: /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/soc/interrupt_controller.sv
+28. Executing Verilog-2005 frontend: /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/soc/reset_controller.sv
+29. Executing Verilog-2005 frontend: /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/soc/sys_regs.sv
+30. Executing Verilog-2005 frontend: /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/soc/raven_soc_top.sv
+31. Executing Verilog-2005 frontend: /OpenROAD-flow-scripts/flow/platforms/sky130hd/cells_clkgate_hd.v
+32. Executing HIERARCHY pass (managing design hierarchy).
+33. Executing AST frontend in derive mode using pre-parsed AST for module `\raven_soc_top'.
+33.1. Analyzing design hierarchy..
+33.2. Executing AST frontend in derive mode using pre-parsed AST for module `\sys_regs'.
+33.3. Executing AST frontend in derive mode using pre-parsed AST for module `\interrupt_controller'.
+33.4. Executing AST frontend in derive mode using pre-parsed AST for module `\ai_accelerator'.
+Warning: Replacing memory \g_lane[7].acc_sel with list of registers. See /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/accelerator/ai_accelerator.sv:194
+Warning: Replacing memory \g_lane[6].acc_sel with list of registers. See /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/accelerator/ai_accelerator.sv:194
+Warning: Replacing memory \g_lane[5].acc_sel with list of registers. See /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/accelerator/ai_accelerator.sv:194
+Warning: Replacing memory \g_lane[4].acc_sel with list of registers. See /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/accelerator/ai_accelerator.sv:194
+Warning: Replacing memory \g_lane[3].acc_sel with list of registers. See /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/accelerator/ai_accelerator.sv:194
+Warning: Replacing memory \g_lane[2].acc_sel with list of registers. See /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/accelerator/ai_accelerator.sv:194
+Warning: Replacing memory \g_lane[1].acc_sel with list of registers. See /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/accelerator/ai_accelerator.sv:194
+Warning: Replacing memory \g_lane[0].acc_sel with list of registers. See /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/accelerator/ai_accelerator.sv:194
+33.5. Executing AST frontend in derive mode using pre-parsed AST for module `\data_memory'.
+33.6. Executing AST frontend in derive mode using pre-parsed AST for module `\memory_bus'.
+33.7. Executing AST frontend in derive mode using pre-parsed AST for module `\instruction_memory'.
+33.8. Executing AST frontend in derive mode using pre-parsed AST for module `\riscv_core'.
+33.9. Executing AST frontend in derive mode using pre-parsed AST for module `\reset_controller'.
+33.10. Analyzing design hierarchy..
+33.11. Executing AST frontend in derive mode using pre-parsed AST for module `\quantization_unit'.
+33.12. Executing AST frontend in derive mode using pre-parsed AST for module `\activation_unit'.
+33.13. Executing AST frontend in derive mode using pre-parsed AST for module `\result_buffer'.
+33.14. Executing AST frontend in derive mode using pre-parsed AST for module `\systolic_array'.
+Warning: Replacing memory \b_bus with list of registers. See /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/accelerator/systolic_array.sv:38
+Warning: Replacing memory \a_bus with list of registers. See /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/accelerator/systolic_array.sv:35
+33.15. Executing AST frontend in derive mode using pre-parsed AST for module `\weight_buffer'.
+33.16. Executing AST frontend in derive mode using pre-parsed AST for module `\activation_buffer'.
+33.17. Executing AST frontend in derive mode using pre-parsed AST for module `\accelerator_controller'.
+Warning: Replacing memory \g_feed[7].b_sel with list of registers. See /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/accelerator/accelerator_controller.sv:248
+Warning: Replacing memory \g_feed[7].a_sel with list of registers. See /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/accelerator/accelerator_controller.sv:247
+Warning: Replacing memory \g_feed[6].b_sel with list of registers. See /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/accelerator/accelerator_controller.sv:248
+Warning: Replacing memory \g_feed[6].a_sel with list of registers. See /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/accelerator/accelerator_controller.sv:247
+Warning: Replacing memory \g_feed[5].b_sel with list of registers. See /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/accelerator/accelerator_controller.sv:248
+Warning: Replacing memory \g_feed[5].a_sel with list of registers. See /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/accelerator/accelerator_controller.sv:247
+Warning: Replacing memory \g_feed[4].b_sel with list of registers. See /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/accelerator/accelerator_controller.sv:248
+Warning: Replacing memory \g_feed[4].a_sel with list of registers. See /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/accelerator/accelerator_controller.sv:247
+Warning: Replacing memory \g_feed[3].b_sel with list of registers. See /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/accelerator/accelerator_controller.sv:248
+Warning: Replacing memory \g_feed[3].a_sel with list of registers. See /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/accelerator/accelerator_controller.sv:247
+Warning: Replacing memory \g_feed[2].b_sel with list of registers. See /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/accelerator/accelerator_controller.sv:248
+Warning: Replacing memory \g_feed[2].a_sel with list of registers. See /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/accelerator/accelerator_controller.sv:247
+Warning: Replacing memory \g_feed[1].b_sel with list of registers. See /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/accelerator/accelerator_controller.sv:248
+Warning: Replacing memory \g_feed[1].a_sel with list of registers. See /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/accelerator/accelerator_controller.sv:247
+Warning: Replacing memory \g_feed[0].b_sel with list of registers. See /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/accelerator/accelerator_controller.sv:248
+Warning: Replacing memory \g_feed[0].a_sel with list of registers. See /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/accelerator/accelerator_controller.sv:247
+33.18. Executing AST frontend in derive mode using pre-parsed AST for module `\register_interface'.
+33.19. Executing AST frontend in derive mode using pre-parsed AST for module `\mem_wb_reg'.
+33.20. Executing AST frontend in derive mode using pre-parsed AST for module `\csr_unit'.
+33.21. Executing AST frontend in derive mode using pre-parsed AST for module `\ex_mem_reg'.
+33.22. Executing AST frontend in derive mode using pre-parsed AST for module `\alu'.
+33.23. Executing AST frontend in derive mode using pre-parsed AST for module `\forwarding_unit'.
+33.24. Executing AST frontend in derive mode using pre-parsed AST for module `\hazard_unit'.
+33.25. Executing AST frontend in derive mode using pre-parsed AST for module `\id_ex_reg'.
+33.26. Executing AST frontend in derive mode using pre-parsed AST for module `\register_file'.
+Warning: Replacing memory \regs with list of registers. See /__w/RAVEN-RISC-V-AI-ML-SoC/RAVEN-RISC-V-AI-ML-SoC/rtl/cpu/register_file.sv:26
+33.27. Executing AST frontend in derive mode using pre-parsed AST for module `\instruction_decoder'.
+33.28. Executing AST frontend in derive mode using pre-parsed AST for module `\if_id_reg'.
+33.29. Analyzing design hierarchy..
+33.30. Executing AST frontend in derive mode using pre-parsed AST for module `\control_unit'.
+33.31. Executing AST frontend in derive mode using pre-parsed AST for module `\processing_element'.
+33.32. Analyzing design hierarchy..
+33.33. Analyzing design hierarchy..
+33.34. Executing AST frontend in derive mode using pre-parsed AST for module `\mac_unit'.
+33.35. Analyzing design hierarchy..
+33.36. Analyzing design hierarchy..
+34. Executing OPT_CLEAN pass (remove unused cells and wires).
+Warning: Ignoring module $paramod$167f98690dd5924e516c566efb3d3a4394454985\systolic_array because it contains processes (run 'proc' command first).
+Warning: Ignoring module control_unit because it contains processes (run 'proc' command first).
+Warning: Ignoring module if_id_reg because it contains processes (run 'proc' command first).
+Warning: Ignoring module instruction_decoder because it contains processes (run 'proc' command first).
+Warning: Ignoring module register_file because it contains processes (run 'proc' command first).
+Warning: Ignoring module id_ex_reg because it contains processes (run 'proc' command first).
+Warning: Ignoring module forwarding_unit because it contains processes (run 'proc' command first).
+Warning: Ignoring module alu because it contains processes (run 'proc' command first).
+Warning: Ignoring module ex_mem_reg because it contains processes (run 'proc' command first).
+Warning: Ignoring module csr_unit because it contains processes (run 'proc' command first).
+Warning: Ignoring module mem_wb_reg because it contains processes (run 'proc' command first).
+Warning: Ignoring module register_interface because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod\accelerator_controller\DIM=s32'00000000000000000000000000001000 because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod\activation_buffer\DIM=s32'00000000000000000000000000001000 because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod\weight_buffer\DIM=s32'00000000000000000000000000001000 because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod\processing_element\ACC_W=s32'00000000000000000000000000010100 because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod\result_buffer\DIM=s32'00000000000000000000000000001000 because it contains processes (run 'proc' command first).
+Warning: Ignoring module activation_unit because it contains processes (run 'proc' command first).
+Warning: Ignoring module quantization_unit because it contains processes (run 'proc' command first).
+Warning: Ignoring module reset_controller because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod\riscv_core\RESET_PC=32'00000000000000000000000000000000 because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod\instruction_memory\DEPTH=s32'00000000000000000000001000000000 because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod\memory_bus\DMEM_DEPTH=s32'00000000000000000000000100000000 because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod\data_memory\DEPTH=s32'00000000000000000000000100000000 because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod$167f98690dd5924e516c566efb3d3a4394454985\ai_accelerator because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod\interrupt_controller\NSRC=s32'00000000000000000000000000000011 because it contains processes (run 'proc' command first).
+Warning: Ignoring module sys_regs because it contains processes (run 'proc' command first).
+35. Executing RTLIL backend.
+Warnings: 54 unique messages, 56 total
+End of script. Logfile hash: ae1a3063d8, time: 0.30s, user: 0.21s, system: 0.02s, MEM: 56.27 MB peak
+Yosys 0.68+post (git sha1 a5af9d690, Release, GNU /usr/local/bin/wrapped-cc/g++ 15.2.0)
+Time spent: 43% 1x hierarchy (0 sec), 38% 4x read_liberty (0 sec), ...
+Elapsed time: 0:00.31[h:]min:sec. CPU time: user 0.28 sys 0.03 (99%). Peak memory: 61276KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+1_1_yosys_canonicalize .rtlil        0        0     1.00       59 795ce110bd

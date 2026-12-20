@@ -1,0 +1,117 @@
+[2026-12-20 20:33:45.896] [miter_logger] [info] MiterStrategy::run starting
+[2026-12-20 20:33:45.896] [miter_logger] [info] Collecting POs for design 0: raven_soc_top
+
+[2026-12-20 20:33:46.189] [miter_logger] [info] Collected 30715 PIs for design 0
+
+[2026-12-20 20:33:46.189] [miter_logger] [info] Collected 92013 POs for design 0
+
+[2026-12-20 20:33:46.190] [miter_logger] [info] design 0 PI summary by model/term (30715 total terminals, 14 unique rows):
+| Model                     | Term       | Count |
+|---------------------------|------------|-------|
+| sky130_fd_sc_hd__edfxtp_1 | Q          | 24576 |
+| sky130_fd_sc_hd__dfrtp_1  | Q          |  6014 |
+| sky130_fd_sc_hd__dfstp_2  | Q          |    48 |
+| raven_soc_top             | prog_wdata |    32 |
+| sky130_fd_sc_hd__dfrtp_2  | Q          |    27 |
+| raven_soc_top             | prog_addr  |     9 |
+| sky130_fd_sc_hd__dfrtp_4  | Q          |     2 |
+| raven_soc_top             | clk        |     1 |
+| raven_soc_top             | fetch_en   |     1 |
+| raven_soc_top             | prog_sel   |     1 |
+| raven_soc_top             | prog_we    |     1 |
+| raven_soc_top             | rst_n      |     1 |
+| sky130_fd_sc_hd__conb_1   | HI         |     1 |
+| sky130_fd_sc_hd__conb_1   | LO         |     1 |
+
+[2026-12-20 20:33:46.194] [miter_logger] [info] design 0 PO summary by model/term (92013 total terminals, 20 unique rows):
+| Model                     | Term        | Count |
+|---------------------------|-------------|-------|
+| sky130_fd_sc_hd__edfxtp_1 | CLK         | 24576 |
+| sky130_fd_sc_hd__edfxtp_1 | D           | 24576 |
+| sky130_fd_sc_hd__edfxtp_1 | DE          | 24576 |
+| sky130_fd_sc_hd__dfrtp_1  | CLK         |  6014 |
+| sky130_fd_sc_hd__dfrtp_1  | D           |  6014 |
+| sky130_fd_sc_hd__dfrtp_1  | RESET_B     |  6014 |
+| sky130_fd_sc_hd__dfstp_2  | CLK         |    48 |
+| sky130_fd_sc_hd__dfstp_2  | D           |    48 |
+| sky130_fd_sc_hd__dfstp_2  | SET_B       |    48 |
+| sky130_fd_sc_hd__dfrtp_2  | CLK         |    27 |
+| sky130_fd_sc_hd__dfrtp_2  | D           |    27 |
+| sky130_fd_sc_hd__dfrtp_2  | RESET_B     |    27 |
+| raven_soc_top             | gpio_o      |     8 |
+| sky130_fd_sc_hd__dfrtp_4  | CLK         |     2 |
+| sky130_fd_sc_hd__dfrtp_4  | D           |     2 |
+| sky130_fd_sc_hd__dfrtp_4  | RESET_B     |     2 |
+| raven_soc_top             | acc_busy_o  |     1 |
+| raven_soc_top             | irq_o       |     1 |
+| raven_soc_top             | test_done_o |     1 |
+| raven_soc_top             | test_pass_o |     1 |
+
+[2026-12-20 20:33:46.197] [miter_logger] [info] Collecting POs for design 1: raven_soc_top
+
+[2026-12-20 20:33:46.509] [miter_logger] [info] size of common inputs: 30713
+[2026-12-20 20:33:46.509] [miter_logger] [info] size of diff0 inputs: 0
+[2026-12-20 20:33:46.509] [miter_logger] [info] size of diff1 inputs: 0
+[2026-12-20 20:33:46.516] [miter_logger] [info] Collected 30715 PIs for design 1
+
+[2026-12-20 20:33:46.516] [miter_logger] [info] Collected 92013 POs for design 1
+
+[2026-12-20 20:33:46.517] [miter_logger] [info] design 1 PI summary by model/term (30715 total terminals, 14 unique rows):
+| Model                     | Term       | Count |
+|---------------------------|------------|-------|
+| sky130_fd_sc_hd__edfxtp_1 | Q          | 24576 |
+| sky130_fd_sc_hd__dfrtp_1  | Q          |  6014 |
+| sky130_fd_sc_hd__dfstp_2  | Q          |    48 |
+| raven_soc_top             | prog_wdata |    32 |
+| sky130_fd_sc_hd__dfrtp_2  | Q          |    27 |
+| raven_soc_top             | prog_addr  |     9 |
+| sky130_fd_sc_hd__dfrtp_4  | Q          |     2 |
+| raven_soc_top             | clk        |     1 |
+| raven_soc_top             | fetch_en   |     1 |
+| raven_soc_top             | prog_sel   |     1 |
+| raven_soc_top             | prog_we    |     1 |
+| raven_soc_top             | rst_n      |     1 |
+| sky130_fd_sc_hd__conb_1   | HI         |     1 |
+| sky130_fd_sc_hd__conb_1   | LO         |     1 |
+
+[2026-12-20 20:33:46.522] [miter_logger] [info] design 1 PO summary by model/term (92013 total terminals, 20 unique rows):
+| Model                     | Term        | Count |
+|---------------------------|-------------|-------|
+| sky130_fd_sc_hd__edfxtp_1 | CLK         | 24576 |
+| sky130_fd_sc_hd__edfxtp_1 | D           | 24576 |
+| sky130_fd_sc_hd__edfxtp_1 | DE          | 24576 |
+| sky130_fd_sc_hd__dfrtp_1  | CLK         |  6014 |
+| sky130_fd_sc_hd__dfrtp_1  | D           |  6014 |
+| sky130_fd_sc_hd__dfrtp_1  | RESET_B     |  6014 |
+| sky130_fd_sc_hd__dfstp_2  | CLK         |    48 |
+| sky130_fd_sc_hd__dfstp_2  | D           |    48 |
+| sky130_fd_sc_hd__dfstp_2  | SET_B       |    48 |
+| sky130_fd_sc_hd__dfrtp_2  | CLK         |    27 |
+| sky130_fd_sc_hd__dfrtp_2  | D           |    27 |
+| sky130_fd_sc_hd__dfrtp_2  | RESET_B     |    27 |
+| raven_soc_top             | gpio_o      |     8 |
+| sky130_fd_sc_hd__dfrtp_4  | CLK         |     2 |
+| sky130_fd_sc_hd__dfrtp_4  | D           |     2 |
+| sky130_fd_sc_hd__dfrtp_4  | RESET_B     |     2 |
+| raven_soc_top             | acc_busy_o  |     1 |
+| raven_soc_top             | irq_o       |     1 |
+| raven_soc_top             | test_done_o |     1 |
+| raven_soc_top             | test_pass_o |     1 |
+
+[2026-12-20 20:33:46.523] [miter_logger] [info] normalizeInputs: starting
+[2026-12-20 20:33:46.586] [miter_logger] [info] size of common inputs: 30715
+[2026-12-20 20:33:46.586] [miter_logger] [info] size of diff0 inputs: 0
+[2026-12-20 20:33:46.586] [miter_logger] [info] size of diff1 inputs: 0
+[2026-12-20 20:33:46.595] [miter_logger] [info] normalizeOutputs: starting
+[2026-12-20 20:33:46.780] [miter_logger] [info] size of common outputs: 92013
+[2026-12-20 20:33:46.780] [miter_logger] [info] size of diff0 outputs: 0
+[2026-12-20 20:33:46.780] [miter_logger] [info] size of diff1 outputs: 0
+[2026-12-20 20:33:46.808] [miter_logger] [info] size of PIs in circuit 0: 30715
+[2026-12-20 20:33:46.808] [miter_logger] [info] size of PIs in circuit 1: 30715
+[2026-12-20 20:33:46.808] [miter_logger] [info] size of POs in circuit 0: 92013
+[2026-12-20 20:33:46.808] [miter_logger] [info] size of POs in circuit 1: 92013
+[2026-12-20 20:33:48.159] [miter_logger] [info] Building miter expression
+[2026-12-20 20:33:48.162] [miter_logger] [info] Finished building miter expression
+[2026-12-20 20:33:48.162] [miter_logger] [info] Starting solver
+[2026-12-20 20:33:48.162] [miter_logger] [info] SAT solver finished: UNSAT
+[2026-12-20 20:33:48.162] [miter_logger] [info] Circuits are IDENTICAL
