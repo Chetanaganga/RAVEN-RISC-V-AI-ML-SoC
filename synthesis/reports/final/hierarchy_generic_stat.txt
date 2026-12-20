@@ -1,0 +1,674 @@
+
+33. Printing statistics.
+
+=== raven_soc_top ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       64 wires
+      649 wire bits
+       60 public wires
+      645 public wire bits
+       12 ports
+       58 port bits
+        5 cells
+        3   $logic_and
+        2   $logic_not
+        8 submodules
+        1   $paramod$167f98690dd5924e516c566efb3d3a4394454985\ai_accelerator
+        1   $paramod\data_memory\DEPTH=s32'00000000000000000000000100000000
+        1   $paramod\instruction_memory\DEPTH=s32'00000000000000000000001000000000
+        1   $paramod\interrupt_controller\NSRC=s32'00000000000000000000000000000011
+        1   $paramod\memory_bus\DMEM_DEPTH=s32'00000000000000000000000100000000
+        1   $paramod\riscv_core\RESET_PC=32'00000000000000000000000000000000
+        1   reset_controller
+        1   sys_regs
+
+=== sys_regs ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       59 wires
+      851 wire bits
+       21 public wires
+      255 public wire bits
+       14 ports
+       93 port bits
+       45 cells
+        6   $adffe
+        2   $alu
+        5   $and
+        8   $eq
+        3   $logic_and
+        1   $logic_not
+        2   $mux
+        3   $not
+        5   $or
+        1   $pmux
+        6   $reduce_and
+        2   $reduce_bool
+        1   $reduce_or
+
+=== reset_controller ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        8 wires
+       10 wire bits
+        8 public wires
+       10 public wire bits
+        5 ports
+        5 port bits
+        3 cells
+        3   $adff
+
+=== $paramod\instruction_memory\DEPTH=s32'00000000000000000000001000000000 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       12 wires
+      214 wire bits
+        8 public wires
+      109 public wire bits
+        7 ports
+      108 port bits
+        7 cells
+        2   $logic_not
+        1   $mem_v2
+        4   $mux
+
+=== $paramod\memory_bus\DMEM_DEPTH=s32'00000000000000000000000100000000 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       59 wires
+      691 wire bits
+       48 public wires
+      587 public wire bits
+       38 ports
+      515 port bits
+       30 cells
+        5   $eq
+       10   $logic_and
+        4   $logic_not
+        3   $logic_or
+        8   $mux
+
+=== register_interface ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       92 wires
+      704 wire bits
+       35 public wires
+      337 public wire bits
+       25 ports
+      265 port bits
+       80 cells
+       16   $adffe
+        5   $and
+       10   $eq
+       11   $logic_and
+        2   $logic_not
+       13   $mux
+        2   $not
+        4   $or
+        1   $pmux
+       12   $reduce_and
+        4   $reduce_bool
+
+=== $paramod\data_memory\DEPTH=s32'00000000000000000000000100000000 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       40 wires
+      860 wire bits
+        9 public wires
+      119 public wire bits
+        9 ports
+      119 port bits
+       32 cells
+        1   $mem_v2
+       30   $mux
+        1   $reduce_or
+
+=== $paramod$167f98690dd5924e516c566efb3d3a4394454985\ai_accelerator ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      231 wires
+     5817 wire bits
+      151 public wires
+     5417 public wire bits
+       17 ports
+      182 port bits
+       80 cells
+        8   $alu
+        7   $eq
+        1   $logic_not
+       16   $mux
+       16   $not
+        8   $or
+        8   $pmux
+        8   $reduce_and
+        8   $reduce_or
+       22 submodules
+        1   $paramod$167f98690dd5924e516c566efb3d3a4394454985\systolic_array
+        1   $paramod\accelerator_controller\DIM=s32'00000000000000000000000000001000
+        1   $paramod\activation_buffer\DIM=s32'00000000000000000000000000001000
+        1   $paramod\result_buffer\DIM=s32'00000000000000000000000000001000
+        1   $paramod\weight_buffer\DIM=s32'00000000000000000000000000001000
+        8   activation_unit
+        8   quantization_unit
+        1   register_interface
+
+=== quantization_unit ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       26 wires
+      471 wire bits
+        6 public wires
+      144 public wire bits
+        3 ports
+       45 port bits
+       16 cells
+        4   $alu
+        1   $logic_not
+        3   $mux
+        1   $or
+        1   $reduce_and
+        1   $sshl
+        1   $sshr
+        4   $xor
+
+=== activation_unit ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       11 wires
+      262 wire bits
+        6 public wires
+      162 public wire bits
+        4 ports
+       97 port bits
+        6 cells
+        1   $alu
+        1   $logic_and
+        3   $mux
+        1   $ne
+
+=== $paramod\interrupt_controller\NSRC=s32'00000000000000000000000000000011 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       22 wires
+      101 wire bits
+       14 public wires
+       93 public wire bits
+       10 ports
+       83 port bits
+       13 cells
+        2   $adffe
+        1   $and
+        3   $eq
+        2   $logic_and
+        1   $logic_not
+        1   $pmux
+        2   $reduce_and
+        1   $reduce_or
+
+=== $paramod\accelerator_controller\DIM=s32'00000000000000000000000000001000 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      546 wires
+     4186 wire bits
+      208 public wires
+     2811 public wire bits
+       45 ports
+     1530 port bits
+      333 cells
+        1   $adff
+       16   $adffe
+       34   $alu
+       70   $eq
+       23   $logic_and
+       16   $logic_not
+        1   $logic_or
+        2   $macc_v2
+       49   $mux
+       16   $ne
+       32   $not
+       11   $or
+       22   $pmux
+       20   $reduce_and
+        6   $reduce_bool
+       14   $reduce_or
+
+=== $paramod\activation_buffer\DIM=s32'00000000000000000000000000001000 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       14 wires
+     3210 wire bits
+        6 public wires
+      551 public wire bits
+        6 ports
+      551 port bits
+        7 cells
+        1   $adffe
+        1   $alu
+        1   $and
+        1   $not
+        1   $or
+        2   $shift
+
+=== $paramod\weight_buffer\DIM=s32'00000000000000000000000000001000 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       30 wires
+     5395 wire bits
+       11 public wires
+      844 public wire bits
+       11 ports
+      844 port bits
+       17 cells
+        2   $adffe
+        2   $alu
+        2   $and
+        2   $mux
+        2   $not
+        2   $or
+        1   $reduce_bool
+        4   $shift
+
+=== $paramod\processing_element\ACC_W=s32'00000000000000000000000000010100 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       17 wires
+      149 wire bits
+       10 public wires
+       76 public wire bits
+        9 ports
+       56 port bits
+       10 cells
+        3   $adffe
+        6   $mux
+        1   $reduce_bool
+        1 submodules
+        1   $paramod\mac_unit\ACC_W=s32'00000000000000000000000000010100
+
+=== $paramod\result_buffer\DIM=s32'00000000000000000000000000001000 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       15 wires
+      720 wire bits
+        9 public wires
+      615 public wire bits
+        7 ports
+      295 port bits
+        6 cells
+        1   $adffe
+        1   $alu
+        1   $bmux
+        2   $mux
+        1   $shiftx
+
+=== $paramod\mac_unit\ACC_W=s32'00000000000000000000000000010100 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+       56 wire bits
+        4 public wires
+       56 public wire bits
+        4 ports
+       56 port bits
+        1 cells
+        1   $macc_v2
+
+=== $paramod\riscv_core\RESET_PC=32'00000000000000000000000000000000 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      272 wires
+     2812 wire bits
+      144 public wires
+     1781 public wire bits
+       22 ports
+      308 port bits
+      157 cells
+        1   $adffe
+        5   $alu
+       17   $eq
+       35   $logic_and
+       15   $logic_not
+       14   $logic_or
+       42   $mux
+        2   $ne
+        4   $not
+        2   $or
+        9   $pmux
+        2   $reduce_and
+        4   $reduce_bool
+        2   $reduce_or
+        1   $shl
+        2   $xor
+       10 submodules
+        1   alu
+        1   csr_unit
+        1   ex_mem_reg
+        1   forwarding_unit
+        1   hazard_unit
+        1   id_ex_reg
+        1   if_id_reg
+        1   instruction_decoder
+        1   mem_wb_reg
+        1   register_file
+
+=== $paramod$167f98690dd5924e516c566efb3d3a4394454985\systolic_array ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      151 wires
+     2564 wire bits
+      151 public wires
+     2564 public wire bits
+        7 ports
+     1412 port bits
+       64 submodules
+       64   $paramod\processing_element\ACC_W=s32'00000000000000000000000000010100
+
+=== mem_wb_reg ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       17 wires
+      211 wire bits
+       16 public wires
+      210 public wire bits
+       16 ports
+      210 port bits
+        8 cells
+        1   $adff
+        6   $adffe
+        1   $mux
+
+=== ex_mem_reg ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       50 wires
+      536 wire bits
+       38 public wires
+      488 public wire bits
+       38 ports
+      488 port bits
+       29 cells
+       17   $adffe
+        9   $mux
+        2   $not
+        1   $reduce_and
+
+=== id_ex_reg ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       71 wires
+      581 wire bits
+       56 public wires
+      530 public wire bits
+       56 ports
+      530 port bits
+       41 cells
+       26   $adffe
+       12   $mux
+        2   $not
+        1   $reduce_and
+
+=== if_id_reg ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       18 wires
+      173 wire bits
+       12 public wires
+      136 public wire bits
+       12 ports
+      136 port bits
+       10 cells
+        4   $adffe
+        3   $mux
+        2   $not
+        1   $reduce_and
+
+=== csr_unit ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      133 wires
+     1964 wire bits
+       36 public wires
+      640 public wire bits
+       20 ports
+      249 port bits
+      115 cells
+       12   $adffe
+        3   $alu
+        1   $and
+       25   $eq
+       11   $logic_and
+        3   $logic_not
+        2   $logic_or
+       26   $mux
+        3   $ne
+        4   $not
+        1   $or
+        2   $pmux
+        9   $reduce_and
+        8   $reduce_bool
+        5   $reduce_or
+
+=== forwarding_unit ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       26 wires
+       44 wire bits
+       12 public wires
+       30 public wire bits
+       10 ports
+       28 port bits
+       18 cells
+        4   $eq
+        8   $logic_and
+        4   $mux
+        2   $reduce_bool
+
+=== hazard_unit ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       20 wires
+       32 wire bits
+       12 public wires
+       24 public wire bits
+       10 ports
+       22 port bits
+       11 cells
+        2   $eq
+        7   $logic_and
+        1   $logic_or
+        1   $reduce_bool
+
+=== instruction_decoder ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       30 wires
+      119 wire bits
+       25 public wires
+      113 public wire bits
+       24 ports
+      106 port bits
+        7 cells
+        5   $eq
+        1   $pmux
+        1   $reduce_or
+        1 submodules
+        1   control_unit
+
+=== control_unit ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      130 wires
+      205 wire bits
+       22 public wires
+       73 public wire bits
+       19 ports
+       56 port bits
+      124 cells
+        1   $alu
+       24   $eq
+        4   $logic_and
+        2   $logic_not
+        3   $logic_or
+       61   $mux
+        4   $ne
+        3   $not
+        1   $or
+       10   $pmux
+        1   $reduce_and
+        2   $reduce_bool
+        8   $reduce_or
+
+=== register_file ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      176 wires
+     1366 wire bits
+       40 public wires
+     1106 public wire bits
+        9 ports
+      114 port bits
+      169 cells
+       31   $adffe
+       95   $eq
+        3   $logic_and
+        2   $logic_not
+        4   $mux
+        2   $pmux
+       31   $reduce_and
+        1   $reduce_bool
+
+=== alu ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       30 wires
+      502 wire bits
+        5 public wires
+      105 public wire bits
+        4 ports
+      100 port bits
+       22 cells
+        2   $alu
+        1   $and
+        9   $eq
+        1   $logic_not
+        1   $not
+        1   $or
+        1   $pmux
+        1   $shl
+        1   $shr
+        1   $sshr
+        3   $xor
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+     2249 raven_soc_top
+       80 $paramod$167f98690dd5924e516c566efb3d3a4394454985\ai_accelerator
+       10     $paramod\processing_element\ACC_W=s32'00000000000000000000000000010100
+        1       $paramod\mac_unit\ACC_W=s32'00000000000000000000000000010100
+      333   $paramod\accelerator_controller\DIM=s32'00000000000000000000000000001000
+        7   $paramod\activation_buffer\DIM=s32'00000000000000000000000000001000
+        6   $paramod\result_buffer\DIM=s32'00000000000000000000000000001000
+       17   $paramod\weight_buffer\DIM=s32'00000000000000000000000000001000
+        6   activation_unit
+       16   quantization_unit
+       80   register_interface
+       32 $paramod\data_memory\DEPTH=s32'00000000000000000000000100000000
+        7 $paramod\instruction_memory\DEPTH=s32'00000000000000000000001000000000
+       13 $paramod\interrupt_controller\NSRC=s32'00000000000000000000000000000011
+       30 $paramod\memory_bus\DMEM_DEPTH=s32'00000000000000000000000100000000
+      157 $paramod\riscv_core\RESET_PC=32'00000000000000000000000000000000
+       22   alu
+      115   csr_unit
+       29   ex_mem_reg
+       18   forwarding_unit
+       11   hazard_unit
+       41   id_ex_reg
+       10   if_id_reg
+        7   instruction_decoder
+      124     control_unit
+        8   mem_wb_reg
+      169   register_file
+        3 reset_controller
+       45 sys_regs
+
+        +----------Count including submodules.
+        | 
+     3956 wires
+    53501 wire bits
+     2149 public wires
+    31089 public wire bits
+     1341 ports
+    16711 port bits
+        - memories
+        - memory bits
+        - processes
+     2249 cells
+        5   $adff
+      333   $adffe
+       99   $alu
+       16   $and
+        1   $bmux
+      284   $eq
+      128   $logic_and
+       60   $logic_not
+       24   $logic_or
+       66   $macc_v2
+        2   $mem_v2
+      720   $mux
+       33   $ne
+       74   $not
+       44   $or
+       58   $pmux
+      102   $reduce_and
+       95   $reduce_bool
+       41   $reduce_or
+        6   $shift
+        1   $shiftx
+        2   $shl
+        1   $shr
+        8   $sshl
+        9   $sshr
+       37   $xor
+        8 submodules
+        1   $paramod$167f98690dd5924e516c566efb3d3a4394454985\ai_accelerator
+        1   $paramod\data_memory\DEPTH=s32'00000000000000000000000100000000
+        1   $paramod\instruction_memory\DEPTH=s32'00000000000000000000001000000000
+        1   $paramod\interrupt_controller\NSRC=s32'00000000000000000000000000000011
+        1   $paramod\memory_bus\DMEM_DEPTH=s32'00000000000000000000000100000000
+        1   $paramod\riscv_core\RESET_PC=32'00000000000000000000000000000000
+        1   reset_controller
+        1   sys_regs
+

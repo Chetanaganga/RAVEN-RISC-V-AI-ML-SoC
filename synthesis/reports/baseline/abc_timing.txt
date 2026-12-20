@@ -1,0 +1,326 @@
+
+37. Executing ABC pass (technology mapping using ABC).
+
+37.1. Summary of detected clock domains:
+  178956 cells in clk={ }, en={ }, arst={ }, srst={ }
+
+37.2. Extracting gate netlist of module `\raven_soc_top' to `<abc-temp-dir>/input.blif'..
+Warning: ABC: merged SCL conversion failed, falling back to liberty format
+ABC: conversion output:
+'C:\Users\DARSHA~1\eda\oss-cad-suite\bin\yosys-abc" -c "read_lib' is not recognized as an internal or external command,
+
+operable program or batch file.
+
+Warning: ABC: Merged scl conversion failed, using liberty format
+No matching clock domain found. Not extracting any FF cells.
+
+37.2.1. Executed ABC.
+Extracted 147358 gates and 178826 wires to a netlist network with 31468 inputs and 8420 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.15 sec
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_12" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_3" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_6" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__decap_8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfsbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfsbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_4".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__diode_2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__dlclkp_1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__dlclkp_2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__dlclkp_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtn_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_8".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__edfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__edfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_0".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvn_8".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__einvp_8".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_bleeder_1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_12" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_3" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_6" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__lpflow_decapkapwr_8" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__lpflow_inputisolatch_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfbbn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfbbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfbbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfsbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfsbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfstp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfstp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfstp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sdfxtp_4".
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__sdlclkp_1" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__sdlclkp_2" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped cell "sky130_fd_sc_hd__sdlclkp_4" without logic function.
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__sedfxtp_4".
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "C:\Users\DARSHA~1\PROCES~1/../../../ProgramData/raven_pdk/sky130_fd_sc_hd__tt_025C_1v80.lib" has 334 cells (94 skipped: 63 seq; 13 tri-state; 18 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.39 sec
+ABC: Memory =   16.01 MB. Time =     0.39 sec
+ABC: Warning: Detected 9 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf -D 25000 
+ABC: Warning: Relaxing user-specified delay target from 25000.00 to 25000.00.
+ABC: Warning: Relaxing user-specified delay target from 25000.00 to 25000.00.
+ABC: Warning: Relaxing user-specified delay target from 25000.00 to 25000.00.
+ABC: Warning: Relaxing user-specified delay target from 25000.00 to 25000.00.
+ABC: Warning: Relaxing user-specified delay target from 25000.00 to 25000.00.
+ABC: + &put 
+ABC: + buffer -p 
+ABC: + upsize -D 25000 
+ABC: + dnsize -D 25000 
+ABC: + stime -p 
+ABC: WireLoad = "none"  Gates = 112095 (  8.1 %)   Cap =  5.2 ff (  4.4 %)   Area =   705749.38 ( 84.7 %)   Delay = 24851.57 ps  (  1.0 %)               
+ABC: Path  0 --    8385 : 0   12 pi                                   A =   0.00  Df =   0.0   -0.0 ps  S =   0.0 ps  Cin =  0.0 ff  Cout =  27.7 ff  Cmax =   0.0 ff  G =    0  
+ABC: Path  1 --   45608 : 2    3 sky130_fd_sc_hd__nand2b_1            A =   6.26  Df = 135.7  -34.9 ps  S =  83.3 ps  Cin =  1.9 ff  Cout =   6.4 ff  Cmax = 150.2 ff  G =  322  
+ABC: Path  2 --   45727 : 2    4 sky130_fd_sc_hd__nor2_1              A =   3.75  Df = 303.1 -134.3 ps  S = 186.9 ps  Cin =  2.4 ff  Cout =   9.2 ff  Cmax =  86.1 ff  G =  374  
+ABC: Path  3 --   45728 : 1   10 sky130_fd_sc_hd__clkbuf_1            A =   3.75  Df = 583.0 -242.2 ps  S = 288.4 ps  Cin =  2.1 ff  Cout =  24.0 ff  Cmax = 130.0 ff  G = 1091  
+ABC: Path  4 --  136436 : 6    1 sky130_fd_sc_hd__a222oi_1            A =  10.01  Df = 739.9  -55.3 ps  S = 249.1 ps  Cin =  2.3 ff  Cout =   2.4 ff  Cmax =  65.9 ff  G =  102  
+ABC: Path  5 --  136437 : 2    2 sky130_fd_sc_hd__nand2_1             A =   3.75  Df = 835.8  -56.5 ps  S =  64.1 ps  Cin =  2.3 ff  Cout =   4.2 ff  Cmax = 166.6 ff  G =  171  
+ABC: Path  6 --  136441 : 3    2 sky130_fd_sc_hd__o21ai_1             A =   5.00  Df = 936.4  -23.5 ps  S = 135.4 ps  Cin =  2.3 ff  Cout =   4.8 ff  Cmax =  80.6 ff  G =  203  
+ABC: Path  7 --  136442 : 1    2 sky130_fd_sc_hd__inv_1               A =   3.75  Df =1010.3  -22.0 ps  S =  66.0 ps  Cin =  2.3 ff  Cout =   6.7 ff  Cmax = 181.3 ff  G =  283  
+ABC: Path  8 --  136443 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =1390.7 -206.5 ps  S =  96.3 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path  9 --  136444 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =1782.6 -391.9 ps  S =  96.3 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 10 --  136445 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =2167.7 -556.2 ps  S =  86.7 ps  Cin =  2.8 ff  Cout =   6.7 ff  Cmax = 155.7 ff  G =  235  
+ABC: Path 11 --  136446 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =2558.1 -743.4 ps  S =  96.3 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 12 --  136447 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =2943.2 -929.9 ps  S =  86.7 ps  Cin =  2.8 ff  Cout =   6.7 ff  Cmax = 155.7 ff  G =  235  
+ABC: Path 13 --  136448 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =3326.7-1061.9 ps  S =  86.8 ps  Cin =  2.8 ff  Cout =   6.7 ff  Cmax = 155.7 ff  G =  235  
+ABC: Path 14 --  136449 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =3710.3-1141.0 ps  S =  86.7 ps  Cin =  2.8 ff  Cout =   6.7 ff  Cmax = 155.7 ff  G =  235  
+ABC: Path 15 --  136450 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =4093.8-1255.0 ps  S =  86.7 ps  Cin =  2.8 ff  Cout =   6.7 ff  Cmax = 155.7 ff  G =  235  
+ABC: Path 16 --  136451 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =4484.2-1341.6 ps  S =  96.3 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 17 --  136452 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =4869.2-1444.9 ps  S =  86.7 ps  Cin =  2.8 ff  Cout =   6.7 ff  Cmax = 155.7 ff  G =  235  
+ABC: Path 18 --  136453 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =5259.6-1510.0 ps  S =  96.3 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 19 --  136454 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =5651.5-1668.8 ps  S =  96.3 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 20 --  136455 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =6036.6-1727.4 ps  S =  86.7 ps  Cin =  2.8 ff  Cout =   6.7 ff  Cmax = 155.7 ff  G =  235  
+ABC: Path 21 --  136456 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =6422.1-1827.4 ps  S =  89.5 ps  Cin =  2.8 ff  Cout =   7.1 ff  Cmax = 155.7 ff  G =  245  
+ABC: Path 22 --  136459 : 2    1 sky130_fd_sc_hd__nand2_1             A =   3.75  Df =6490.4-1844.0 ps  S =  42.9 ps  Cin =  2.3 ff  Cout =   2.4 ff  Cmax = 166.6 ff  G =  100  
+ABC: Path 23 --  136460 : 2    2 sky130_fd_sc_hd__nand2_1             A =   3.75  Df =6556.0-1825.2 ps  S =  78.6 ps  Cin =  2.3 ff  Cout =   6.7 ff  Cmax = 166.6 ff  G =  281  
+ABC: Path 24 --  136461 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =6942.8-2011.8 ps  S =  96.3 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 25 --  136462 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =7327.9-2125.8 ps  S =  86.7 ps  Cin =  2.8 ff  Cout =   6.7 ff  Cmax = 155.7 ff  G =  235  
+ABC: Path 26 --  136463 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =7711.5-2220.5 ps  S =  86.7 ps  Cin =  2.8 ff  Cout =   6.7 ff  Cmax = 155.7 ff  G =  235  
+ABC: Path 27 --  136464 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =8101.8-2360.3 ps  S =  96.3 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 28 --  136465 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =8488.8-2437.5 ps  S =  89.5 ps  Cin =  2.8 ff  Cout =   7.1 ff  Cmax = 155.7 ff  G =  245  
+ABC: Path 29 --  136467 : 2    1 sky130_fd_sc_hd__nand2_1             A =   3.75  Df =8554.1-2390.9 ps  S =  46.3 ps  Cin =  2.3 ff  Cout =   2.0 ff  Cmax = 166.6 ff  G =   86  
+ABC: Path 30 --  136468 : 3    2 sky130_fd_sc_hd__o21ai_1             A =   5.00  Df =8628.8-2360.6 ps  S = 170.5 ps  Cin =  2.3 ff  Cout =   6.7 ff  Cmax =  80.6 ff  G =  288  
+ABC: Path 31 --  136469 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =9007.1-2515.9 ps  S =  86.7 ps  Cin =  2.8 ff  Cout =   6.7 ff  Cmax = 155.7 ff  G =  235  
+ABC: Path 32 --  136470 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =9390.7-2704.1 ps  S =  86.8 ps  Cin =  2.8 ff  Cout =   6.7 ff  Cmax = 155.7 ff  G =  235  
+ABC: Path 33 --  136471 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =9774.2-2794.3 ps  S =  86.7 ps  Cin =  2.8 ff  Cout =   6.7 ff  Cmax = 155.7 ff  G =  235  
+ABC: Path 34 --  136472 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =10159.7-2884.2 ps  S =  89.5 ps  Cin =  2.8 ff  Cout =   7.1 ff  Cmax = 155.7 ff  G =  245  
+ABC: Path 35 --  136475 : 2    1 sky130_fd_sc_hd__nand2_1             A =   3.75  Df =10228.0-2900.8 ps  S =  42.9 ps  Cin =  2.3 ff  Cout =   2.4 ff  Cmax = 166.6 ff  G =  100  
+ABC: Path 36 --  136476 : 2    2 sky130_fd_sc_hd__nand2_1             A =   3.75  Df =10293.6-2882.1 ps  S =  78.6 ps  Cin =  2.3 ff  Cout =   6.7 ff  Cmax = 166.6 ff  G =  281  
+ABC: Path 37 --  136477 : 3    3 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =10685.6-2876.1 ps  S = 102.7 ps  Cin =  2.8 ff  Cout =   8.6 ff  Cmax = 155.7 ff  G =  298  
+ABC: Path 38 --  136493 : 3    2 sky130_fd_sc_hd__and3_1              A =   6.26  Df =10855.2-2778.8 ps  S =  70.8 ps  Cin =  1.5 ff  Cout =   4.9 ff  Cmax = 157.5 ff  G =  308  
+ABC: Path 39 --  136496 : 2    2 sky130_fd_sc_hd__nor2_1              A =   3.75  Df =10997.1-2860.2 ps  S = 139.9 ps  Cin =  2.4 ff  Cout =   6.5 ff  Cmax =  86.1 ff  G =  265  
+ABC: Path 40 --  136497 : 3    2 sky130_fd_sc_hd__o21ai_0             A =   5.00  Df =11105.5-2783.1 ps  S = 194.4 ps  Cin =  1.7 ff  Cout =   4.9 ff  Cmax =  50.4 ff  G =  274  
+ABC: Path 41 --  136505 : 2    1 sky130_fd_sc_hd__nand2_1             A =   3.75  Df =11195.9-2801.2 ps  S =  54.9 ps  Cin =  2.3 ff  Cout =   2.4 ff  Cmax = 166.6 ff  G =  100  
+ABC: Path 42 --  136506 : 3    1 sky130_fd_sc_hd__a21oi_1             A =   5.00  Df =11253.0 -119.6 ps  S = 101.0 ps  Cin =  2.3 ff  Cout =   2.5 ff  Cmax =  74.2 ff  G =  100  
+ABC: Path 43 --  136507 : 2    4 sky130_fd_sc_hd__nor2_1              A =   3.75  Df =11414.5 -208.7 ps  S = 181.4 ps  Cin =  2.4 ff  Cout =   9.0 ff  Cmax =  86.1 ff  G =  359  
+ABC: Path 44 --  136508 : 3    3 sky130_fd_sc_hd__a21oi_1             A =   5.00  Df =11497.3 -124.4 ps  S = 180.5 ps  Cin =  2.3 ff  Cout =   6.6 ff  Cmax =  74.2 ff  G =  272  
+ABC: Path 45 --  136589 : 2    2 sky130_fd_sc_hd__lpflow_inputiso0n_1 A =   6.26  Df =11679.5 -122.5 ps  S =  94.2 ps  Cin =  1.5 ff  Cout =   7.8 ff  Cmax = 158.4 ff  G =  511  
+ABC: Path 46 --  136590 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =12060.8 -298.0 ps  S =  98.6 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 47 --  136591 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =12452.8 -482.7 ps  S =  99.9 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 48 --  136592 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =12844.7 -666.7 ps  S = 100.3 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 49 --  136593 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =13236.6 -850.7 ps  S =  99.9 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 50 --  136594 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =13628.5-1034.8 ps  S =  99.9 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 51 --  136595 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =14020.5-1218.9 ps  S =  99.9 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 52 --  136596 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =14412.4-1403.0 ps  S =  99.9 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 53 --  136597 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =14804.3-1587.1 ps  S = 106.7 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 54 --  136598 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =15197.1-1769.9 ps  S = 103.0 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  274  
+ABC: Path 55 --  136599 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =15589.2-1953.1 ps  S =  99.9 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 56 --  136600 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =15981.1-2137.2 ps  S =  99.9 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 57 --  136601 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =16373.0-2321.3 ps  S = 101.9 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 58 --  136602 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =16765.0-2504.7 ps  S =  99.9 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 59 --  136603 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =17156.9-2688.8 ps  S =  99.9 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 60 --  136604 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =17549.7-2874.0 ps  S =  99.7 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  274  
+ABC: Path 61 --  136605 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =17941.8-3058.3 ps  S =  99.9 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 62 --  136606 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =18333.7-3242.4 ps  S =  99.9 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 63 --  136607 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =18710.6-3427.4 ps  S =  81.1 ps  Cin =  2.8 ff  Cout =   5.6 ff  Cmax = 155.7 ff  G =  194  
+ABC: Path 64 --  136608 : 3    3 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =19110.9-3614.2 ps  S = 114.0 ps  Cin =  2.8 ff  Cout =   9.6 ff  Cmax = 155.7 ff  G =  335  
+ABC: Path 65 --  136609 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =19505.6-3796.1 ps  S = 104.7 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 66 --  136610 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =19897.5-3978.5 ps  S = 104.8 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 67 --  136611 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =20289.4-4160.9 ps  S = 104.7 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 68 --  136612 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =20681.3-4343.2 ps  S = 101.6 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 69 --  136613 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =21073.2-4526.7 ps  S = 102.0 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 70 --  136614 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =21465.1-4710.1 ps  S =  99.9 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  272  
+ABC: Path 71 --  136615 : 3    2 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =21841.8-4894.9 ps  S =  81.1 ps  Cin =  2.8 ff  Cout =   5.6 ff  Cmax = 155.7 ff  G =  193  
+ABC: Path 72 --  136616 : 3    3 sky130_fd_sc_hd__maj3_1              A =  10.01  Df =22230.4-5082.7 ps  S = 100.0 ps  Cin =  2.8 ff  Cout =   7.8 ff  Cmax = 155.7 ff  G =  271  
+ABC: Path 73 --  136617 : 2    3 sky130_fd_sc_hd__nor2b_1             A =   6.26  Df =22394.4-5052.6 ps  S = 163.6 ps  Cin =  1.9 ff  Cout =   7.3 ff  Cmax =  82.4 ff  G =  363  
+ABC: Path 74 --  136644 : 3    2 sky130_fd_sc_hd__o21ai_1             A =   5.00  Df =22576.3-5118.6 ps  S = 176.0 ps  Cin =  2.3 ff  Cout =   7.1 ff  Cmax =  80.6 ff  G =  298  
+ABC: Path 75 --  136645 : 2    2 sky130_fd_sc_hd__xor2_1              A =   8.76  Df =22779.3-5165.5 ps  S = 156.1 ps  Cin =  4.4 ff  Cout =   5.1 ff  Cmax =  76.9 ff  G =  109  
+ABC: Path 76 --  136714 : 2    1 sky130_fd_sc_hd__nor2_1              A =   3.75  Df =22831.8-5137.0 ps  S =  80.9 ps  Cin =  2.4 ff  Cout =   2.5 ff  Cmax =  86.1 ff  G =   98  
+ABC: Path 77 --  136715 : 3    2 sky130_fd_sc_hd__a21oi_1             A =   5.00  Df =22970.9 -176.6 ps  S = 134.5 ps  Cin =  2.3 ff  Cout =   4.2 ff  Cmax =  74.2 ff  G =  172  
+ABC: Path 78 --  136716 : 2    1 sky130_fd_sc_hd__nand2_1             A =   3.75  Df =23030.8 -160.1 ps  S =  43.4 ps  Cin =  2.3 ff  Cout =   1.7 ff  Cmax = 166.6 ff  G =   71  
+ABC: Path 79 --  136717 : 3    2 sky130_fd_sc_hd__o21ai_0             A =   5.00  Df =23109.0 -157.8 ps  S = 175.9 ps  Cin =  1.7 ff  Cout =   4.2 ff  Cmax =  50.4 ff  G =  236  
+ABC: Path 80 --  136743 : 3    2 sky130_fd_sc_hd__a21oi_1             A =   5.00  Df =23211.8  -84.6 ps  S = 147.5 ps  Cin =  2.3 ff  Cout =   4.9 ff  Cmax =  74.2 ff  G =  201  
+ABC: Path 81 --  136745 : 3    3 sky130_fd_sc_hd__a21o_1              A =   7.51  Df =23406.7 -123.9 ps  S =  71.6 ps  Cin =  2.4 ff  Cout =   6.6 ff  Cmax = 177.6 ff  G =  266  
+ABC: Path 82 --  136751 : 4    1 sky130_fd_sc_hd__or4_1               A =   7.51  Df =23893.8 -201.1 ps  S =  79.4 ps  Cin =  1.5 ff  Cout =   2.5 ff  Cmax = 167.6 ff  G =  157  
+ABC: Path 83 --  136760 : 3    1 sky130_fd_sc_hd__nor3_1              A =   5.00  Df =24061.4 -329.0 ps  S = 141.5 ps  Cin =  2.4 ff  Cout =   2.5 ff  Cmax =  52.2 ff  G =   99  
+ABC: Path 84 --  136761 : 5    1 sky130_fd_sc_hd__a41oi_1             A =   8.76  Df =24186.7 -250.7 ps  S = 149.4 ps  Cin =  2.3 ff  Cout =   2.6 ff  Cmax =  65.9 ff  G =  105  
+ABC: Path 85 --  136869 : 3    1 sky130_fd_sc_hd__nor3_1              A =   5.00  Df =24357.2 -352.3 ps  S = 122.9 ps  Cin =  2.4 ff  Cout =   1.8 ff  Cmax =  52.2 ff  G =   71  
+ABC: Path 86 --  136870 : 3    7 sky130_fd_sc_hd__o21ai_0             A =   5.00  Df =24535.3 -161.8 ps  S = 447.1 ps  Cin =  1.7 ff  Cout =  13.9 ff  Cmax =  50.4 ff  G =  785  
+ABC: Path 87 --  136938 : 3    1 sky130_fd_sc_hd__o21ai_0             A =   5.00  Df =24737.3  -84.9 ps  S = 132.6 ps  Cin =  1.7 ff  Cout =   2.5 ff  Cmax =  50.4 ff  G =  136  
+ABC: Path 88 --  136939 : 4    1 sky130_fd_sc_hd__a22o_1              A =   8.76  Df =24851.6  -12.6 ps  S =  28.3 ps  Cin =  2.4 ff  Cout =   0.0 ff  Cmax = 159.3 ff  G =    0  
+ABC: Start-point = pi8384 (\u_acc.u_ctrl.row [1]).  End-point = po3809 ($auto$rtlil.cc:3445:MuxGate$343578).
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+37.2.2. Re-integrating ABC results.
+ABC RESULTS:   sky130_fd_sc_hd__a2111oi_0 cells:       29
+ABC RESULTS:   sky130_fd_sc_hd__a211o_1 cells:       43
+ABC RESULTS:   sky130_fd_sc_hd__a211oi_1 cells:      496
+ABC RESULTS:   sky130_fd_sc_hd__a21bo_2 cells:        9
+ABC RESULTS:   sky130_fd_sc_hd__a21boi_0 cells:      735
+ABC RESULTS:   sky130_fd_sc_hd__a21boi_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a21o_1 cells:      341
+ABC RESULTS:   sky130_fd_sc_hd__a21oi_1 cells:     9827
+ABC RESULTS:   sky130_fd_sc_hd__a221o_1 cells:      202
+ABC RESULTS:   sky130_fd_sc_hd__a221oi_1 cells:     1041
+ABC RESULTS:   sky130_fd_sc_hd__a222oi_1 cells:     2507
+ABC RESULTS:   sky130_fd_sc_hd__a22o_1 cells:     1735
+ABC RESULTS:   sky130_fd_sc_hd__a22oi_1 cells:     2516
+ABC RESULTS:   sky130_fd_sc_hd__a2bb2oi_1 cells:       12
+ABC RESULTS:   sky130_fd_sc_hd__a311o_1 cells:       17
+ABC RESULTS:   sky130_fd_sc_hd__a311oi_1 cells:      155
+ABC RESULTS:   sky130_fd_sc_hd__a31o_2 cells:       88
+ABC RESULTS:   sky130_fd_sc_hd__a31oi_1 cells:      951
+ABC RESULTS:   sky130_fd_sc_hd__a32o_1 cells:     1167
+ABC RESULTS:   sky130_fd_sc_hd__a32oi_1 cells:       86
+ABC RESULTS:   sky130_fd_sc_hd__a41o_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a41oi_1 cells:        9
+ABC RESULTS:   sky130_fd_sc_hd__and2_0 cells:       62
+ABC RESULTS:   sky130_fd_sc_hd__and2_1 cells:       10
+ABC RESULTS:   sky130_fd_sc_hd__and3_1 cells:      719
+ABC RESULTS:   sky130_fd_sc_hd__and3b_1 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__and4_1 cells:       46
+ABC RESULTS:   sky130_fd_sc_hd__and4b_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__buf_1 cells:      132
+ABC RESULTS:   sky130_fd_sc_hd__buf_2 cells:        9
+ABC RESULTS:   sky130_fd_sc_hd__clkbuf_1 cells:     3691
+ABC RESULTS:   sky130_fd_sc_hd__inv_1 cells:     1781
+ABC RESULTS:   sky130_fd_sc_hd__inv_2 cells:        7
+ABC RESULTS:   sky130_fd_sc_hd__lpflow_clkbufkapwr_1 cells:     3455
+ABC RESULTS:   sky130_fd_sc_hd__lpflow_clkinvkapwr_1 cells:        7
+ABC RESULTS:   sky130_fd_sc_hd__lpflow_inputiso0n_1 cells:      736
+ABC RESULTS:   sky130_fd_sc_hd__lpflow_isobufsrc_1 cells:     2672
+ABC RESULTS:   sky130_fd_sc_hd__maj3_1 cells:     3087
+ABC RESULTS:   sky130_fd_sc_hd__mux2_2 cells:     1628
+ABC RESULTS:   sky130_fd_sc_hd__mux2i_1 cells:     1058
+ABC RESULTS:   sky130_fd_sc_hd__mux4_2 cells:     1233
+ABC RESULTS:   sky130_fd_sc_hd__nand2_1 cells:    16527
+ABC RESULTS:   sky130_fd_sc_hd__nand2b_1 cells:      997
+ABC RESULTS:   sky130_fd_sc_hd__nand3_1 cells:     1807
+ABC RESULTS:   sky130_fd_sc_hd__nand3b_1 cells:       10
+ABC RESULTS:   sky130_fd_sc_hd__nand4_1 cells:      474
+ABC RESULTS:   sky130_fd_sc_hd__nand4b_1 cells:       10
+ABC RESULTS:   sky130_fd_sc_hd__nor2_1 cells:    12138
+ABC RESULTS:   sky130_fd_sc_hd__nor2b_1 cells:      324
+ABC RESULTS:   sky130_fd_sc_hd__nor3_1 cells:     1622
+ABC RESULTS:   sky130_fd_sc_hd__nor3b_1 cells:       29
+ABC RESULTS:   sky130_fd_sc_hd__nor4_1 cells:      127
+ABC RESULTS:   sky130_fd_sc_hd__nor4b_1 cells:        8
+ABC RESULTS:   sky130_fd_sc_hd__nor4bb_1 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__o2111a_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o2111ai_1 cells:       23
+ABC RESULTS:   sky130_fd_sc_hd__o211a_1 cells:       19
+ABC RESULTS:   sky130_fd_sc_hd__o211ai_1 cells:      462
+ABC RESULTS:   sky130_fd_sc_hd__o21a_1 cells:      480
+ABC RESULTS:   sky130_fd_sc_hd__o21ai_0 cells:     9903
+ABC RESULTS:   sky130_fd_sc_hd__o21ai_1 cells:       36
+ABC RESULTS:   sky130_fd_sc_hd__o21ba_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o21bai_1 cells:      113
+ABC RESULTS:   sky130_fd_sc_hd__o221a_2 cells:       10
+ABC RESULTS:   sky130_fd_sc_hd__o221ai_1 cells:      607
+ABC RESULTS:   sky130_fd_sc_hd__o22a_1 cells:       68
+ABC RESULTS:   sky130_fd_sc_hd__o22ai_1 cells:     1883
+ABC RESULTS:   sky130_fd_sc_hd__o2bb2ai_1 cells:       14
+ABC RESULTS:   sky130_fd_sc_hd__o311a_1 cells:       22
+ABC RESULTS:   sky130_fd_sc_hd__o311ai_0 cells:      131
+ABC RESULTS:   sky130_fd_sc_hd__o31a_1 cells:       16
+ABC RESULTS:   sky130_fd_sc_hd__o31ai_1 cells:      432
+ABC RESULTS:   sky130_fd_sc_hd__o32a_1 cells:       19
+ABC RESULTS:   sky130_fd_sc_hd__o32ai_1 cells:       88
+ABC RESULTS:   sky130_fd_sc_hd__o41a_1 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o41ai_1 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__or2_0 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__or2_2 cells:     1308
+ABC RESULTS:   sky130_fd_sc_hd__or3_1 cells:      342
+ABC RESULTS:   sky130_fd_sc_hd__or4_1 cells:       19
+ABC RESULTS:   sky130_fd_sc_hd__or4b_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__xnor2_1 cells:    14046
+ABC RESULTS:   sky130_fd_sc_hd__xnor3_1 cells:      147
+ABC RESULTS:   sky130_fd_sc_hd__xor2_1 cells:     5495
+ABC RESULTS:   sky130_fd_sc_hd__xor3_1 cells:       19
+ABC RESULTS:        internal signals:   138938
+ABC RESULTS:           input signals:    31468
+ABC RESULTS:          output signals:     8420
+Removing temp directory.
+Removing global temp directory.

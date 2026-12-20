@@ -1,0 +1,20 @@
+# ABC script for RAVEN liberty mapping: Yosys' default delay-driven flow
+# (&nf mapper) followed by buffering, gate sizing against the delay target {D}
+# and a static timing summary (stime -p) of the register-to-register logic
+# (pre-placement: no wire load, no clock tree; typical corner tt/25C/1.80V).
+strash
+&get -n
+&fraig -x
+&put
+scorr
+dc2
+dretime
+strash
+&get -n
+&dch -f
+&nf {D}
+&put
+buffer -p
+upsize {D}
+dnsize {D}
+stime -p
