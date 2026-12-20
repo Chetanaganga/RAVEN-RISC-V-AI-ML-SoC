@@ -1,0 +1,10 @@
+vvp -n C:\Users\Darshan Gowda\Processor_AIML_SoC\build\sim\tb_soc.vvp +name=csr_trap_test +imem=C:\Users\Darshan Gowda\Processor_AIML_SoC\build\sw\csr_trap_test\csr_trap_test.imem.hex +dmem=C:\Users\Darshan Gowda\Processor_AIML_SoC\build\sw\csr_trap_test\csr_trap_test.dmem.hex +cov=C:\Users\Darshan Gowda\Processor_AIML_SoC\verification\results\logs\soc_coverage.txt
+
+WARNING: C:\Users\Darshan Gowda\Processor_AIML_SoC\verification\testbench\tb_raven_soc.sv:168: $readmemh(C:\Users\Darshan Gowda\Processor_AIML_SoC\build\sw\csr_trap_test\csr_trap_test.imem.hex): Not enough words in the file for the requested range [0:511].
+WARNING: C:\Users\Darshan Gowda\Processor_AIML_SoC\verification\testbench\tb_raven_soc.sv:170: $readmemh(C:\Users\Darshan Gowda\Processor_AIML_SoC\build\sw\csr_trap_test\csr_trap_test.dmem.hex): Not enough words in the file for the requested range [0:255].
+------------------------------------------------------------------
+RESULT csr_trap_test PASS status=0x00000001 cycles=403 instret=286 CPI=1.409 assert_errors=0 stack_errors=0          
+  pipeline: load_use=3 redirects=4 freeze=0 fwd[a:mem=43 wb=4 b:mem=33 wb=0]
+  traps: irq=0 exc=15 mret=15 | accel: ops=0 int8=0 relu=0 bias=0 err=0 dma_rd=0 dma_wr=0 busy_cycles=0
+------------------------------------------------------------------
+C:\Users\Darshan Gowda\Processor_AIML_SoC\verification\testbench\tb_raven_soc.sv:236: $finish called at 19495000 (1ps)

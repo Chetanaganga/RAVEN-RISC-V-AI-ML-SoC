@@ -1,0 +1,11 @@
+C:\Users\Darshan Gowda\AppData\Local\Programs\Python\Python310\python.exe C:\Users\Darshan Gowda\Processor_AIML_SoC\software\python_reference\compare_mlp.py C:\Users\Darshan Gowda\Processor_AIML_SoC\build\sw\mlp_demo\mlp_demo.elf C:\Users\Darshan Gowda\Processor_AIML_SoC\build\sw\mlp_demo\dmem_dump.hex --report C:\Users\Darshan Gowda\Processor_AIML_SoC\verification\results\mlp_demo_report.md
+
+[mlp] hidden(INT8)  : MATCH
+[mlp] logits(INT32) : MATCH
+[mlp] classes       : MATCH
+[mlp] firmware self-check mismatches = 0
+[mlp] accelerated inference : 1226 cycles (accelerator busy: layer1 88, layer2 136)
+[mlp] software-only (RV32I) : 179582 cycles
+[mlp] end-to-end speed-up   : 146.5x
+[mlp] predicted classes     : [2, 2, 1, 2, 2, 2, 2, 2]
+[mlp] RESULT PASS
